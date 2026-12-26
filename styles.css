@@ -1,0 +1,384 @@
+:root {
+  --bg: #131313;
+  --surface: #1a1b1b;
+  --line: rgb(229 226 225 / 10%);
+  --text: #e5e2e1;
+  --text-2: #bdc3c3;
+  --muted: #8b9292;
+  --accent: #72d7d3;
+  --on-accent: #003736;
+  --serif: 'Playfair Display', Georgia, serif;
+  --out: cubic-bezier(.23, 1, .32, 1);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font: 400 16px/1.6 Inter, system-ui, sans-serif; }
+a { color: var(--accent); text-underline-offset: 4px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-weight: 500; line-height: 1.2; }
+h1, h2 { font-family: var(--serif); text-wrap: balance; }
+h1 { font-size: clamp(36px, 6vw, 64px); }
+h2 { font-size: clamp(28px, 4vw, 40px); }
+h3 { font-size: 20px; }
+.muted { color: var(--muted); font-size: 14px; }
+
+.top { display: flex; align-items: center; gap: 32px; min-height: 80px; flex-wrap: wrap; }
+.logo { display: inline-flex; align-items: center; gap: 8px; color: var(--text); text-decoration: none; font: italic 500 22px var(--serif); }
+.top nav { display: flex; gap: 24px; margin-inline: auto; }
+.top nav a { color: var(--text-2); text-decoration: none; font-size: 14px; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--text); }
+.menu { display: none; }
+.btn { display: inline-block; white-space: nowrap; background: var(--accent); color: var(--on-accent); border-radius: 8px; padding: 8px 20px; font-size: 14px; font-weight: 500; text-decoration: none; transition: background-color .15s ease-out, transform .16s var(--out); }
+.btn:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { background: #95e2df; } }
+.caption .btn, .close .btn { padding-block: 12px; line-height: 20px; }
+.actions .text { padding-block: 8px; }
+
+main > section { padding-block: 64px; }
+main > section > h2 { margin-block: 12px 32px; }
+.squares, .units { display: inline-flex; gap: 4px; }
+i.occ, i.note, i.vac { display: inline-block; width: 8px; height: 8px; border-radius: 2px; }
+i.occ { background: var(--accent); }
+i.note { background: #d8b56a; }
+i.vac { box-shadow: inset 0 0 0 1px var(--muted); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 32px; }
+.lead h1 { margin-block: 12px 16px; }
+.lead p { color: var(--text-2); max-width: 600px; }
+
+/* the rule under the header, full width; the home page draws its own */
+body:not(.home) .top { position: relative; }
+body:not(.home) .top::before { content: ''; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); border-bottom: 1px solid var(--line); }
+body { overflow-x: clip; }
+
+.home { --header: 80px; }
+.home .top { position: fixed; inset: 0 0 auto; margin-inline: auto; z-index: 5; min-height: var(--header); }
+.home .top::before { content: ''; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: var(--bg); border-bottom: 1px solid var(--line); transition: opacity .2s ease-out; }
+.home.on-stage .top::before { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.posts { list-style: none; }
+/* Home story: stacked by default, so it reads with no JavaScript. The 3D layer scopes its own rules on top. */
+main > .story { padding: 0; }
+.story canvas, .story .scene-steps { display: none; }
+.caption, .board { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.caption > .squares { display: flex; }
+.caption > :is(h1, h2) { margin-block: 20px 16px; }
+.caption > p:not(.actions) { color: var(--text-2); font-size: 18px; max-width: 46ch; }
+.caption > .actions { margin-top: 32px; }
+.caption[data-scene="1"] { padding-block: max(144px, 22svh) 96px; }
+.caption[data-scene="1"] h1 { max-width: 12em; }
+.caption[data-scene="2"], .caption[data-scene="3"] { padding-block: 64px; border-top: 1px solid var(--line); }
+:is(.board, .slide, .caption) { scroll-margin-top: var(--header); }
+
+/* Stills of the three scenes, for visits without the 3D. While the 3D may still come they stay out of the way (and
+   are not downloaded); home.js adds .stills when it will not. */
+.stage { overflow-x: clip; }
+.still { display: block; width: 100%; height: auto; border-radius: 16px; }
+.scrolly .still { display: none; }
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 500px) {
+  body:not(.stills) .still { display: none; }
+}
+.caption[data-scene="1"] { position: relative; }
+@media (min-width: 801px) {
+  body:not(.scrolly) .caption:has(.still):not([data-scene="1"]) { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: 1fr auto auto 1fr; column-gap: 48px; }
+  body:not(.scrolly) .caption:not([data-scene="1"]) > :not(.still) { grid-column: 1; }
+  body:not(.scrolly) .caption:not([data-scene="1"]) > .squares { align-self: end; }
+  body:not(.scrolly) .caption:not([data-scene="1"]) > .still { grid-column: 2; grid-row: 1 / -1; }
+  /* the first one fills the hero, as the 3D does */
+  body:not(.scrolly) .caption[data-scene="1"] { min-height: min(100svh, 900px); }
+  .caption[data-scene="1"] > :not(.still) { position: relative; }
+  .caption[data-scene="1"] > .still { position: absolute; z-index: -1; inset: 0 auto auto calc(50% - 50vw); width: 100vw; height: 100%; object-fit: cover; object-position: 70% 50%; border-radius: 0; mask-image: linear-gradient(90deg, rgb(0 0 0 / 12%) 30%, #000 62%); }
+}
+@media (max-width: 800px) {
+  .caption > .still { margin-top: 32px; }
+  .caption[data-scene="1"] > .still { width: calc(100% + 40px); max-width: none; margin-inline: -20px; aspect-ratio: 1; object-fit: cover; object-position: 87% 50%; border-radius: 0; }
+}
+/* A project: its words, and a real screen with invented data. Phones get an upright picture (see <picture>). */
+.slide { display: grid; gap: 24px; padding-block: 64px; border-top: 1px solid var(--line); }
+.say { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 56%); grid-template-rows: auto 1fr; gap: 4px 16px; }
+.say h3 { font: 500 28px/32px var(--serif); }
+.say p { line-height: 24px; text-wrap: pretty; }
+.say .count { padding-top: 4px; line-height: 28px; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.say .shows { grid-area: 2 / 1 / auto / span 2; color: var(--text-2); padding-right: 32px; }
+.say .problem { grid-area: 1 / 3; color: var(--text-2); padding-top: 4px; }
+.say .does { grid-area: 2 / 3; }
+/* The pictures are already cropped to the part that matters; a frame of another shape loses the right or bottom edge. */
+.shot { position: relative; aspect-ratio: 2400 / 1143; overflow: clip; border-radius: 8px; background: #f7f6f2; }
+.shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 0 0; }
+@media (max-width: 800px), (max-height: 640px) { .say h3 { font-size: 24px; } }
+.shot::after { content: ''; position: absolute; inset: 0; border: 1px solid rgb(23 33 31 / 16%); border-radius: inherit; }
+/* the tag on every screen, set into its corner */
+.shot figcaption { position: absolute; z-index: 1; right: 0; bottom: 0; display: flex; align-items: center; gap: 8px; padding: 4px 12px; background: #17211f; color: #e5e2e1; border-top-left-radius: 8px; font-size: 13px; line-height: 20px; }
+.shot figcaption::before { content: ''; width: 8px; height: 8px; border-radius: 2px; background: #d8b56a; }
+@media (max-width: 600px) {
+  .shot { aspect-ratio: 1050 / 1635; }
+  .say { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: none; gap: 4px 16px; }
+  .say h3 { margin-bottom: 4px; }
+  .say .count { padding-top: 0; line-height: 32px; }
+  .say :is(.shows, .problem, .does) { grid-area: auto / 1 / auto / -1; font-size: 15px; line-height: 20px; }
+  .say .shows { padding-right: 0; }
+  .say .problem { padding-top: 0; }
+  .say .does { margin-top: 4px; }
+}
+@media (max-width: 360px) { .say h3 { font-size: 20px; } }
+
+/* The 3D story. home.js puts .scrolly on body once the scene can draw. */
+.scrolly > main > .story { position: relative; height: calc(var(--screens) * 100svh); }
+.scrolly .stage { position: sticky; top: 0; height: 100svh; overflow: hidden; overflow: clip; }
+.scrolly .story canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .6s ease-out; }
+.scrolly .story canvas.ready { opacity: 1; }
+.scrolly .work-anchor { position: absolute; width: 1px; height: 1px; }
+.scrolly .caption { position: absolute; z-index: 1; inset: 0; border: 0; pointer-events: none; will-change: translate, opacity; }
+.scrolly .caption > * { position: relative; max-width: 420px; }
+.scrolly .caption[data-scene="1"] h1 { max-width: 9em; }
+.scrolly .caption:not([inert]) .actions { pointer-events: auto; }
+.scrolly .caption:not([data-scene="1"]) { padding-block: 0; display: grid; align-content: center; justify-items: start; }
+/* calm ground behind the words; it fades with the caption */
+.scrolly .caption::before { content: ''; position: absolute; inset: -20% auto -20% calc(50% - 50vw); width: 62vw; background: linear-gradient(90deg, rgb(19 19 19 / 90%) 30%, rgb(19 19 19 / 74%) 62%, transparent); }
+.scrolly .caption[data-scene="3"]::before { width: 44vw; background: linear-gradient(90deg, rgb(19 19 19 / 70%) 30%, transparent); }
+.scrolly .caption[data-scene="3"] h2 { max-width: 7em; }
+@media (min-aspect-ratio: 4/5) { .scrolly .caption[data-scene="3"] { padding-bottom: 18svh; } }
+/* and under the header and the step list */
+.scrolly .stage::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(rgb(19 19 19 / 72%), transparent 120px, transparent calc(100% - 96px), rgb(19 19 19 / 80%)); }
+.scrolly .board { position: absolute; z-index: 1; margin: 0; left: var(--left); top: var(--top); width: var(--width); height: var(--height); opacity: 0; will-change: transform, opacity; pointer-events: none; background: #eef1ee; --pad: 8px; --gap: 12px; box-shadow: 0 0 0 1px #eef1ee; }
+/* the ground under the words, across the wall */
+.scrolly .board::before { content: ''; position: absolute; inset: calc(100% + 8px) -50vw auto; height: 60svh; background: linear-gradient(transparent, rgb(19 19 19 / 88%) 20px); }
+/* The carousel. Pictures lie side by side on the board and home.js moves them by transform; the words under it cross-fade.
+   The ones near the board get a layer of their own, so moving them repaints nothing. Keep it that way: no clip-path, filter
+   or size that changes with the scroll. */
+.scrolly .slide { position: absolute; inset: 0; display: block; border: 0; padding: var(--pad); clip-path: inset(0 0 -60svh); } /* cuts pictures at the board's sides, not the words under it */
+.scrolly .slide.near :is(.shot, .say) { will-change: transform, opacity; }
+.scrolly .shot { aspect-ratio: auto; height: 100%; }
+.scrolly .say { position: absolute; left: 0; top: calc(100% + 24px); width: 100%; padding-inline: max(0px, 20px - var(--left)); } /* never closer to the screen edge than the header */
+@media (max-width: 600px) {
+  .scrolly .board { --pad: 6px; }
+}
+/* small screens have no room for the extra line without making the picture smaller */
+@media (max-width: 600px), (max-height: 640px) { .scrolly .shows { display: none; } }
+/* the tour bar: four steps to jump between, and a way past */
+.story .scene-bar { display: none; }
+.scrolly .story .scene-bar { position: absolute; z-index: 1; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; align-items: center; gap: 20px; font-size: 14px; line-height: 20px; pointer-events: none; }
+.scrolly .story .scene-steps { display: flex; gap: 20px; list-style: none; color: var(--text-2); }
+.scene-steps button { display: flex; align-items: center; gap: 8px; min-height: 40px; background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; pointer-events: auto; }
+.scene-steps button::before { content: ''; width: 8px; height: 8px; border-radius: 2px; box-shadow: inset 0 0 0 1px currentcolor; }
+.scene-steps .on { color: var(--text); }
+.scene-steps .on button::before { background: var(--accent); box-shadow: none; }
+.skip-tour { line-height: 40px; white-space: nowrap; pointer-events: auto; }
+.scene-steps button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 480px) {
+  .scrolly .story :is(.scene-bar, .scene-steps) { gap: 12px; }
+  .scene-steps button { gap: 6px; }
+  /* "Skip" on narrow screens; the rest stays part of the link's name */
+  .skip-tour span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+.offers, .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 24px; list-style: none; }
+.steps { grid-template-columns: repeat(4, 1fr); counter-reset: s; }
+.offers > div, .steps li { border-top: 1px solid var(--line); padding-top: 20px; }
+.steps li::before { counter-increment: s; content: counter(s); color: var(--accent); font-size: 14px; }
+.offers p, .steps p, .about p, .posts p:not(.meta) { color: var(--text-2); margin-top: 8px; }
+.about p { max-width: 640px; font-size: 18px; }
+.close { border-top: 1px solid var(--line); }
+
+/* home: the agents as rows, each with a unit square for where it stands. The chat sits beside them when it is on. */
+.agent-list { list-style: none; border-bottom: 1px solid var(--line); }
+.agent-list li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4px 48px; padding-block: 24px; border-top: 1px solid var(--line); }
+.agent-list p { color: var(--text-2); text-wrap: pretty; }
+.agent-list .where { display: flex; align-items: baseline; gap: 8px; margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 20px; }
+.where i { flex: none; }
+.agents-cols { display: grid; gap: 48px; align-items: start; }
+.chat { display: grid; gap: 16px; min-width: 0; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.chat[hidden] { display: none; }
+.chat-note { margin-top: -8px; color: var(--text-2); font-size: 14px; line-height: 20px; }
+.chat-log { display: flex; flex-direction: column; gap: 16px; height: 280px; overflow-y: auto; overscroll-behavior: contain; padding-block: 16px; border-block: 1px solid var(--line); }
+.chat-log:empty { display: none; }
+.chat-log p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.chat-log .you { align-self: flex-end; max-width: 85%; padding: 8px 12px; background: #262828; border-radius: 8px; }
+.chat-log .reply { max-width: 60ch; color: var(--text-2); }
+.chat-ideas { display: grid; align-content: start; justify-items: start; min-height: 280px; gap: 8px; padding-block: 16px; border-block: 1px solid var(--line); }
+.chat-ideas[hidden] { display: none; }
+.chat-ideas p { color: var(--text-2); font-size: 14px; }
+.chat-ideas .tool { min-height: 44px; text-align: left; color: var(--text); }
+.chat-status { min-height: 20px; color: var(--text-2); font-size: 14px; line-height: 20px; }
+.chat-status.problem { color: #d8b56a; }
+.chat-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; align-items: end; }
+.chat-form label { grid-column: 1 / -1; font-size: 14px; line-height: 20px; }
+.chat-form textarea { width: 100%; min-height: 64px; padding: 8px 12px; background: var(--bg); color: var(--text); border: 1px solid var(--muted); border-radius: 8px; font: 400 16px/24px Inter, system-ui, sans-serif; resize: vertical; }
+.chat-form .btn { min-height: 44px; border: 0; font-family: inherit; line-height: 20px; cursor: pointer; }
+.chat-form .btn[aria-disabled="true"] { background: #2f3b3b; color: var(--text-2); cursor: default; }
+:is(.chat-log, .chat-form textarea, .chat-form .btn):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (min-width: 961px) {
+  .agents-cols:has(.chat:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .agents-cols:has(.chat:not([hidden])) .agent-list li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 961px) and (min-height: 720px) { .chat { position: sticky; top: calc(var(--header) + 24px); } }
+@media (max-width: 800px) {
+  .agent-list li { grid-template-columns: minmax(0, 1fr); }
+  .chat { padding: 20px; }
+}
+
+/* services and 404: words beside a still from the office at dusk */
+.services .lead, .missing .lead { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: center; padding-block: 64px; }
+.lead img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.missing h1, .services h1 { font-size: clamp(36px, 5vw, 56px); }
+/* offers read as rows on a unit board: name on the left, what it is on the right */
+.services .offers { grid-template-columns: minmax(0, 1fr); gap: 0; margin: 0; }
+.services .offers > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 8px 48px; align-items: baseline; padding-block: 32px; }
+.services .offers > div:last-child { border-bottom: 1px solid var(--line); }
+.services .offers h2 { font-size: 28px; }
+.services .offers p { margin: 0; font-size: 18px; }
+.services .offers + * { margin-top: 0; }
+.services main > section:has(.offers) { padding-top: 0; }
+.services .steps { margin-bottom: 32px; }
+.services .steps h3 { margin-top: 8px; }
+
+/* blog: one row per post, date and category in their own column */
+.meta { display: flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; }
+.meta i { flex: none; }
+.blog .lead { padding-bottom: 32px; }
+.blog main > .lead + section { padding-top: 0; }
+.posts li { display: grid; grid-template-columns: 224px minmax(0, 1fr); column-gap: 48px; align-content: start; border-top: 1px solid var(--line); padding-block: 32px; }
+.posts li > :not(.meta) { grid-column: 2; max-width: 34em; }
+.posts .meta { grid-row: 1 / span 2; align-self: start; min-height: 32px; }
+.posts p.muted { color: var(--muted); margin: 0; }
+.posts h2 { font-size: 26px; }
+.posts h2 a { color: var(--text); text-decoration: none; transition: color .15s ease-out; }
+.posts h2 a:hover { color: var(--accent); }
+
+/* articles: one column of about 68 characters, the closing call lined up with it */
+.post, .post + .close { --measure: 36rem; width: min(var(--measure), 100% - 40px); }
+article.post { padding-block: 48px 64px; }
+.post { font-size: 17px; line-height: 1.7; overflow-wrap: break-word; }
+.post .meta { font-size: 14px; }
+.post h1 { font-size: clamp(32px, 5vw, 44px); margin-block: 24px 16px; }
+.post .meta { padding-bottom: 24px; margin-bottom: 32px; border-bottom: 1px solid var(--line); }
+.post h2 { font-size: 28px; margin-block: 48px 16px; }
+.post h3 { margin-block: 32px 8px; line-height: 1.4; }
+.post p, .post li { color: var(--text-2); }
+.post p.muted { color: var(--muted); }
+.post p + p, .post ul, .post ol, .post :is(ul, ol) + p { margin-top: 16px; }
+.post ul, .post ol { padding-left: 24px; }
+.post li + li { margin-top: 8px; }
+.post li::marker { color: var(--muted); }
+.post strong { color: var(--text); font-weight: 500; }
+.post pre { overflow-x: auto; }
+
+footer { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px 32px; padding-block: 48px; border-top: 1px solid var(--line); font-size: 14px; }
+footer > .logo { justify-self: start; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+@media (min-width: 801px) { footer > p:not(.links) { justify-self: end; } }
+footer a { color: var(--text-2); }
+footer a[aria-current] { color: var(--text); }
+
+@media (max-width: 800px) {
+  .top { gap: 0 16px; }
+  .top .btn { margin-left: auto; }
+  .top nav { order: 3; width: 100%; margin: 0; padding-bottom: 12px; }
+  .offers, .steps { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .services .lead, .missing .lead { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 40px; }
+  .services .offers { gap: 0; }
+  .services .offers > div { grid-template-columns: minmax(0, 1fr); padding-block: 24px; }
+  .posts li { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
+  .posts li > :not(.meta) { grid-column: 1; }
+  .posts .meta { grid-row: auto; min-height: 0; }
+  footer { grid-template-columns: minmax(0, 1fr); }
+  .home { --header: 104px; }
+  .home .top { align-content: center; }
+  .caption[data-scene="1"] { padding-block: 136px 64px; }
+}
+
+/* Tall screens: the words go above the subject, and only the part behind them is darkened. home.js measures them. */
+@media (max-aspect-ratio: 4/5) {
+  .scrolly .caption:not([data-scene="1"]) { align-content: start; padding-top: calc(var(--header) + 24px); }
+  .scrolly .caption[data-scene]::before { --ground: 86%; inset: 0 calc(50% - 50vw) auto; width: auto; height: calc(var(--words, 50svh) + 72px); background: linear-gradient(rgb(19 19 19 / var(--ground)) calc(100% - 84px), rgb(19 19 19 / 48%) calc(100% - 44px), transparent); }
+  .scrolly .caption[data-scene="3"]::before { --ground: 76%; }
+}
+@media (max-width: 600px) and (max-aspect-ratio: 4/5) {
+  .caption[data-scene="1"] { padding-top: 120px; }
+  .caption[data-scene="1"] > p:not(.actions) { font-size: 16px; line-height: 1.5; }
+  .caption[data-scene="1"] > .actions { margin-top: 20px; }
+}
+
+/* short screens: keep the hero links above the step list */
+@media (max-height: 680px) {
+  .scrolly .caption[data-scene="1"] { padding-top: calc(var(--header) + 8px); }
+  .scrolly .caption[data-scene="1"] h1 { font-size: clamp(30px, 5vw, 44px); margin-block: 8px 12px; }
+  .scrolly .caption[data-scene="1"] > p:not(.actions) { font-size: 16px; line-height: 1.5; }
+  .scrolly .caption[data-scene="1"] .actions { margin-top: 20px; }
+}
+@media (max-width: 800px) and (min-aspect-ratio: 4/5), (min-aspect-ratio: 4/5) and (max-aspect-ratio: 115/100) {
+  .scrolly .caption:not([data-scene="3"]) > * { max-width: 44vw; }
+  .scrolly .caption:not([data-scene="3"])::before { width: 72vw; background: linear-gradient(90deg, rgb(19 19 19 / 88%) 58%, transparent); }
+}
+
+/* ?shot=1|2|3 */
+.shot :is(.top, .caption, .scene-bar, .skip, .to-top) { visibility: hidden; }
+.shot .stage::after { display: none; }
+
+/* skip link, shown when it takes focus */
+.skip { position: fixed; z-index: 20; left: 12px; top: 12px; background: var(--accent); color: var(--on-accent); border-radius: 8px; padding: 10px 16px; font-size: 14px; font-weight: 500; }
+.skip:not(:focus-visible) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+main:focus, #build:focus { outline: none; }
+#build { scroll-margin-top: var(--header, 0px); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* small buttons added by site.js */
+.tool { display: inline-flex; justify-content: center; align-items: center; min-height: 36px; padding: 4px 12px; background: none; border: 1px solid var(--line); border-radius: 8px; font: 400 14px/20px Inter, system-ui, sans-serif; color: var(--text-2); cursor: pointer; transition: color .15s ease-out, border-color .15s ease-out, transform .16s var(--out); }
+.tool:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .tool:hover { color: var(--text); border-color: var(--muted); } }
+:is(.tool, .to-top, .menu):focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer p > .tool { margin-left: 12px; }
+
+/* phone menu; without script, or if site.js fails to load, the links stay in their own row */
+@media (max-width: 800px) and (scripting: enabled) {
+  html:not(.no-site) .menu { display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin-left: auto; background: none; border: 0; border-radius: 8px; color: var(--text); cursor: pointer; }
+  html:not(.no-site) .top .btn { margin-left: 0; }
+  html:not(.no-site) .top nav { display: none; position: absolute; z-index: 10; top: 100%; left: calc(50% - 50vw); right: calc(50% - 50vw); flex-direction: column; gap: 0; margin: 0; padding: 4px max(20px, 50vw - 50%) 12px; width: auto; background: var(--bg); border-bottom: 1px solid var(--line); }
+  html:not(.no-site) .top.open nav { display: flex; }
+  html:not(.no-site) .top nav a { padding-block: 12px; font-size: 16px; }
+  html:not(.no-site) .home { --header: 80px; }
+  html:not(.no-site) body:not(.home) .top { position: relative; }
+  html:not(.no-site) .home.on-stage .top.open::before { opacity: 1; }
+}
+.menu .x, .menu[aria-expanded="true"] .bars { display: none; }
+.menu[aria-expanded="true"] .x { display: inline; }
+@media (max-width: 360px) {
+  .top { column-gap: 8px; }
+  .top .btn { padding-inline: 12px; }
+}
+
+/* back to top */
+.to-top { position: fixed; z-index: 6; right: 16px; bottom: 16px; display: grid; place-items: center; width: 44px; height: 44px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; color: var(--text); cursor: pointer; visibility: hidden; opacity: 0; transition: opacity .15s ease-out, visibility 0s .15s; }
+.to-top.shown { visibility: visible; opacity: 1; transition: opacity .15s ease-out; }
+@media (scripting: enabled) { html:not(.no-site) footer { padding-bottom: 80px; } }
+
+/* articles: progress, contents, previous and next */
+.read-bar { position: fixed; z-index: 10; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); transform-origin: left; scale: 0 1; }
+.post-tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.toc { margin-bottom: 32px; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: 14px; }
+.toc summary { cursor: pointer; font-weight: 500; min-height: 32px; }
+.post .toc ul { list-style: none; padding: 0; margin-top: 8px; }
+.post .toc li { margin: 0; }
+.toc li.h3 { padding-left: 16px; }
+.toc a { display: block; padding-block: 4px; color: var(--text-2); text-decoration: none; }
+.toc a:hover { color: var(--accent); text-decoration: underline; }
+.post :is(h2, h3) { scroll-margin-top: 24px; }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.5; }
+.pager a { color: var(--text); text-decoration: none; }
+.pager a:hover { color: var(--accent); }
+.pager span { display: block; color: var(--muted); margin-bottom: 4px; }
+.pager .next { grid-column: 2; text-align: right; }
+@media (max-width: 500px) {
+  .pager { grid-template-columns: minmax(0, 1fr); }
+  .pager .next { grid-column: 1; text-align: left; }
+}
+
+/* articles on paper: black on white, the words only */
+@media print {
+  body:has(article.post) { --bg: #fff; --text: #111; --text-2: #222; --muted: #555; --line: #ccc; --accent: #111; background: #fff; }
+  body:has(article.post) :is(.top, .close, footer, .skip, .to-top, .read-bar, .toc, .pager, .post-tools) { display: none; }
+  article.post { width: auto; max-width: none; padding: 0; font-size: 11pt; }
+  .post :is(h1, h2, h3) { break-after: avoid; }
+  .post :is(p, li) { orphans: 3; widows: 3; }
+}

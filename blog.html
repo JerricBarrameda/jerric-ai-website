@@ -1,305 +1,51 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Jerric AI | The Future of AI Automation</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/blog-youtube.min.css"/>
-<style>
-        html, body { overflow-x: hidden; max-width: 100%; }
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-            vertical-align: middle;
-        }
-        .glass-panel {
-            background: rgba(26, 143, 140, 0.05);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .editorial-grain::before {
-            content: "";
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            opacity: 0.03;
-            pointer-events: none;
-            background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
-        }
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: #131313; }
-        ::-webkit-scrollbar-thumb { background: #1a8f8c; border-radius: 10px; }
-    </style>
-<link rel="stylesheet" href="animations.css"/>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog | Jerric AI</title>
+<meta name="description" content="Notes on building automations and AI systems.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog | Jerric AI">
+<meta property="og:description" content="Notes on building automations and AI systems.">
+<meta property="og:url" content="https://www.jerricbarrameda.site/blog.html">
+<meta property="og:image" content="https://www.jerricbarrameda.site/assets/scene-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.jerricbarrameda.site/blog.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:ital,wght@0,500;1,500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/site.js" onerror="document.documentElement.classList.add('no-site')"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary selection:text-on-primary">
-<!-- Global Background Shader -->
-<div class="fixed inset-0 z-0 pointer-events-none opacity-30">
-
-</div>
-<!-- Navigation (TopNavBar Component) -->
-<header class="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between p-4 sm:p-5">
-<a href="index.html" class="flex items-center gap-2">
-<svg width="26" height="26" viewBox="0 0 256 256" fill="#ffffff"><path d="M 256 256 L 128 256 L 0 128 L 128 128 Z M 256 128 L 128 128 L 0 0 L 128 0 Z"></path></svg>
-<span class="text-white text-2xl italic" style="font-family:'Playfair Display', serif;">Jerric AI</span>
-</a>
-<nav class="hidden md:flex absolute left-1/2 -translate-x-1/2 bg-white/20 backdrop-blur-md border border-white/30 rounded-full px-2 py-2 items-center gap-1">
-<a href="index.html" class="text-white/80 hover:bg-white/20 hover:text-white transition-colors px-4 py-1.5 rounded-full text-sm font-medium">About</a>
-<a href="services.html" class="text-white/80 hover:bg-white/20 hover:text-white transition-colors px-4 py-1.5 rounded-full text-sm font-medium">Services</a>
-<a href="blog.html" class="text-white px-4 py-1.5 rounded-full text-sm font-medium">Blog</a>
-<a href="youtube.html" class="text-white/80 hover:bg-white/20 hover:text-white transition-colors px-4 py-1.5 rounded-full text-sm font-medium">YouTube</a>
-</nav>
-<a href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer" class="hidden md:block bg-[#72d7d3] text-[#003736] text-sm font-semibold px-6 py-2.5 rounded-full hover:bg-white transition-colors">Book a Call</a>
-<button id="jerric-nav-toggle" aria-label="Open menu" class="md:hidden text-white p-2">
-<svg id="jerric-nav-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
-<svg id="jerric-nav-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="6" y1="18" x2="18" y2="6"></line></svg>
-</button>
-<div id="jerric-nav-mobile" class="hidden md:hidden absolute top-full left-4 right-4 mt-2 bg-black/90 backdrop-blur-md border border-white/20 rounded-2xl p-3 flex flex-col gap-1">
-<a href="index.html" class="text-white/80 hover:bg-white/10 hover:text-white transition-colors px-4 py-2.5 rounded-lg text-sm font-medium">About</a>
-<a href="services.html" class="text-white/80 hover:bg-white/10 hover:text-white transition-colors px-4 py-2.5 rounded-lg text-sm font-medium">Services</a>
-<a href="blog.html" class="bg-white/10 text-white px-4 py-2.5 rounded-lg text-sm font-medium">Blog</a>
-<a href="youtube.html" class="text-white/80 hover:bg-white/10 hover:text-white transition-colors px-4 py-2.5 rounded-lg text-sm font-medium">YouTube</a>
-<a href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer" class="bg-[#72d7d3] text-[#003736] text-sm font-semibold px-4 py-2.5 rounded-lg text-center mt-1">Book a Call</a>
-</div>
+<body class="blog">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="logo" href="/"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric AI</span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
+<nav id="site-nav"><a href="/#work">Work</a><a href="/services.html">Services</a><a href="/blog.html" aria-current="page">Blog</a></nav>
+<a class="btn" href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer">Book a call</a>
 </header>
-<script>
-(function(){
-  var btn = document.getElementById('jerric-nav-toggle');
-  var menu = document.getElementById('jerric-nav-mobile');
-  var iconOpen = document.getElementById('jerric-nav-icon-open');
-  var iconClose = document.getElementById('jerric-nav-icon-close');
-  if (!btn || !menu) return;
-  btn.addEventListener('click', function(){
-    var isOpen = !menu.classList.contains('hidden');
-    menu.classList.toggle('hidden');
-    iconOpen.classList.toggle('hidden');
-    iconClose.classList.toggle('hidden');
-    btn.setAttribute('aria-label', isOpen ? 'Open menu' : 'Close menu');
-  });
-})();
-</script>
-<main class="relative z-10 pt-24">
-<!-- Featured Hero Section -->
-<section class="px-margin-mobile md:px-margin-desktop py-xl max-w-[1440px] mx-auto">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-center">
-<div class="space-y-md order-2 lg:order-1">
-<div class="inline-flex items-center space-x-xs text-primary">
-<span class="font-label-sm text-label-sm uppercase tracking-widest px-xs py-base border border-primary/20 bg-primary/5">Featured Article</span>
-<span class="w-12 h-[1px] bg-primary/30"></span>
-</div>
-<h1 class="text-headline-xl-mobile md:text-headline-xl font-headline-xl text-on-surface leading-tight">
-The Future of AI Automation:<br/><span class="text-primary italic">What Actually Changes for Businesses in 2026</span>
-</h1>
-<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl leading-relaxed">
-By 2026, roughly 40% of enterprise applications include AI agents. For a small business, the same self-running systems that used to need a dev team now take an afternoon to build.
-</p>
-<div class="pt-md flex flex-wrap items-center gap-md">
-<a href="the-future-of-ai-automation.html" class="group flex items-center space-x-xs bg-primary text-on-primary px-lg py-sm font-label-md transition-all hover:shadow-[0_0_20px_rgba(114,215,211,0.3)]">
-<span>READ FULL ARTICLE</span>
-<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
-</a>
-<div class="flex items-center space-x-sm border-l border-white/10 pl-md">
-<div class="w-10 h-10 rounded-full border border-primary/20 bg-surface-container flex items-center justify-center">
-<span class="material-symbols-outlined text-primary">person</span>
-</div>
-<div>
-<p class="text-label-sm font-label-sm text-on-surface">By Jerric Barrameda</p>
-<p class="text-xs text-on-surface-variant">26 JUN 2026</p>
-</div>
-</div>
-</div>
-</div>
-<div class="order-1 lg:order-2 relative aspect-[4/3] rounded-xl overflow-hidden glass-panel editorial-grain">
-<div class="w-full h-full flex items-center justify-center bg-gradient-to-br from-surface-container via-surface-container-high to-primary/10">
-<div class="text-center p-lg">
-<span class="material-symbols-outlined text-primary/30 text-[120px]" style="font-variation-settings:'FILL' 0,'wght' 100">hub</span>
-</div>
-</div>
-<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
-</div>
-</div>
-</section>
-<!-- Category Grid (Bento Style) -->
-<section class="px-margin-mobile md:px-margin-desktop py-lg max-w-[1440px] mx-auto">
-<div class="mb-lg">
-<h2 class="text-headline-lg font-headline-lg text-on-surface">Core Disciplines</h2>
-<div class="w-16 h-1 bg-primary mt-xs"></div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
-<!-- AI Strategy -->
-<div class="glass-panel p-lg rounded-xl group hover:border-primary/40 transition-all cursor-pointer relative overflow-hidden">
-<div class="absolute top-0 right-0 p-md opacity-10 group-hover:opacity-20 transition-opacity">
-<span class="material-symbols-outlined text-6xl" style="font-variation-settings: 'FILL' 1;">insights</span>
-</div>
-<span class="text-label-sm font-label-sm text-primary uppercase mb-base block">Strategy</span>
-<h3 class="text-headline-md font-headline-md text-on-surface mt-base">AI Strategy</h3>
-<p class="text-on-surface-variant text-body-md mt-sm">Enterprise-grade roadmaps for implementing generative models at scale.</p>
-<div class="mt-lg h-[1px] w-full bg-white/10 group-hover:bg-primary/30 transition-colors"></div>
-</div>
-<!-- Automation Workflows -->
-<div class="glass-panel p-lg rounded-xl group hover:border-primary/40 transition-all cursor-pointer relative overflow-hidden bg-primary/5">
-<div class="absolute top-0 right-0 p-md opacity-10 group-hover:opacity-20 transition-opacity">
-<span class="material-symbols-outlined text-6xl" style="font-variation-settings: 'FILL' 1;">hub</span>
-</div>
-<span class="text-label-sm font-label-sm text-primary uppercase mb-base block">Implementation</span>
-<h3 class="text-headline-md font-headline-md text-on-surface mt-base">Automation Workflows</h3>
-<p class="text-on-surface-variant text-body-md mt-sm">Building resilient pipes between LLMs and legacy enterprise software.</p>
-<div class="mt-lg h-[1px] w-full bg-white/10 group-hover:bg-primary/30 transition-colors"></div>
-</div>
-<!-- Tool Reviews -->
-<div class="glass-panel p-lg rounded-xl group hover:border-primary/40 transition-all cursor-pointer relative overflow-hidden">
-<div class="absolute top-0 right-0 p-md opacity-10 group-hover:opacity-20 transition-opacity">
-<span class="material-symbols-outlined text-6xl" style="font-variation-settings: 'FILL' 1;">terminal</span>
-</div>
-<span class="text-label-sm font-label-sm text-primary uppercase mb-base block">Critical Analysis</span>
-<h3 class="text-headline-md font-headline-md text-on-surface mt-base">Tool Reviews</h3>
-<p class="text-on-surface-variant text-body-md mt-sm">Unbiased, technical deep-dives into the latest AI development stacks.</p>
-<div class="mt-lg h-[1px] w-full bg-white/10 group-hover:bg-primary/30 transition-colors"></div>
-</div>
-</div>
-</section>
-<!-- Recent Articles (Asymmetric List) -->
-<section class="px-margin-mobile md:px-margin-desktop py-xl max-w-[1440px] mx-auto">
-<div class="flex flex-col md:flex-row justify-between items-end mb-lg">
-<div>
-<h2 class="text-headline-lg font-headline-lg text-on-surface">Technical Insights</h2>
-<p class="text-on-surface-variant mt-base">Recent thoughts from the engineering frontline.</p>
-</div>
-<a href="blog.html" class="text-primary font-label-sm text-label-sm uppercase tracking-widest hover:underline decoration-2 underline-offset-8 mt-md md:mt-0">View All Posts</a>
-</div>
-<div class="space-y-gutter">
-<article class="group flex flex-col md:flex-row gap-lg items-center border-b border-white/5 pb-lg">
-<div class="w-full md:w-1/3 aspect-[16/9] overflow-hidden rounded-lg glass-panel flex items-center justify-center bg-gradient-to-br from-surface-container to-surface-container-high">
-<span class="material-symbols-outlined text-primary/20 text-[72px]" style="font-variation-settings:'FILL' 0,'wght' 100">terminal</span>
-</div>
-<div class="flex-1 space-y-sm">
-<div class="flex items-center space-x-md text-label-sm font-label-sm text-on-surface-variant">
-<span>20 JUN 2026</span>
-<span class="w-1 h-1 rounded-full bg-primary/40"></span>
-<span class="text-secondary uppercase">Tool Review</span>
-</div>
-<h3 class="text-headline-md font-headline-md text-on-surface group-hover:text-primary transition-colors">Prompt Injection: Securing the New Attack Surface in 2026</h3>
-<p class="text-on-surface-variant text-body-md line-clamp-2">Prompt injection sits at the top of the OWASP Gen AI list as LLM01, with around 73% of production AI deployments vulnerable. Here are five defensive patterns I apply to every automation I build.</p>
-<a class="inline-block text-label-md font-label-md text-primary pt-base border-b border-transparent hover:border-primary transition-all" href="prompt-injection-securing-the-new-attack-surface.html">READ MORE</a>
-</div>
-</article>
-<article class="group flex flex-col md:flex-row gap-lg items-center border-b border-white/5 pb-lg">
-<div class="w-full md:w-1/3 aspect-[16/9] overflow-hidden rounded-lg glass-panel flex items-center justify-center bg-gradient-to-br from-surface-container to-surface-container-high">
-<span class="material-symbols-outlined text-primary/20 text-[72px]" style="font-variation-settings:'FILL' 0,'wght' 100">insights</span>
-</div>
-<div class="flex-1 space-y-sm">
-<div class="flex items-center space-x-md text-label-sm font-label-sm text-on-surface-variant">
-<span>12 JUN 2026</span>
-<span class="w-1 h-1 rounded-full bg-primary/40"></span>
-<span class="text-primary uppercase">AI Strategy</span>
-</div>
-<h3 class="text-headline-md font-headline-md text-on-surface group-hover:text-primary transition-colors">The Cost of Intelligence: Optimizing LLM Spend in 2026</h3>
-<p class="text-on-surface-variant text-body-md line-clamp-2">You can cut most AI API bills by 50–70% using three levers: prompt caching, model routing, and batch processing. Most teams never set them up and pay full price on every call.</p>
-<a class="inline-block text-label-md font-label-md text-primary pt-base border-b border-transparent hover:border-primary transition-all" href="the-cost-of-intelligence-optimizing-llm-spend.html">READ MORE</a>
-</div>
-</article>
-<article class="group flex flex-col md:flex-row gap-lg items-center border-b border-white/5 pb-lg">
-<div class="w-full md:w-1/3 aspect-[16/9] overflow-hidden rounded-lg glass-panel flex items-center justify-center bg-gradient-to-br from-surface-container to-surface-container-high">
-<span class="material-symbols-outlined text-primary/20 text-[72px]" style="font-variation-settings:'FILL' 0,'wght' 100">play_circle</span>
-</div>
-<div class="flex-1 space-y-sm">
-<div class="flex items-center space-x-md text-label-sm font-label-sm text-on-surface-variant">
-<span>04 JUN 2026</span>
-<span class="w-1 h-1 rounded-full bg-primary/40"></span>
-<span class="text-tertiary uppercase">YouTube</span>
-</div>
-<h3 class="text-headline-md font-headline-md text-on-surface group-hover:text-primary transition-colors">Building Your First AI Agent in 2026 (No Python Required)</h3>
-<p class="text-on-surface-variant text-body-md line-clamp-2">Using n8n's AI Agent node with GPT-4o, you can ship a research or lead-qualification agent in an afternoon — roughly 3× faster than writing the equivalent control logic in Python.</p>
-<a class="inline-block text-label-md font-label-md text-primary pt-base border-b border-transparent hover:border-primary transition-all" href="building-your-first-ai-agent.html">WATCH VIDEO</a>
-</div>
-</article>
-</div>
-</section>
-<!-- Newsletter Section (The Pulse) -->
-<section class="px-margin-mobile md:px-margin-desktop py-xl max-w-[1440px] mx-auto">
-<div class="relative rounded-2xl glass-panel p-lg md:p-xl overflow-hidden editorial-grain">
-<!-- Background visual element -->
-<div class="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-primary/10 blur-[100px]"></div>
-<div class="absolute -left-20 -bottom-20 w-64 h-64 rounded-full bg-primary/5 blur-[80px]"></div>
-<div class="relative z-10 max-w-2xl">
-<h2 class="text-headline-lg font-headline-lg text-on-surface">The Jerric AI Pulse</h2>
-<p class="text-body-lg text-on-surface-variant mt-sm">Weekly technical briefings on the automation economy. No hype. No filler. Just engineering truth.</p>
-<form class="mt-lg flex flex-col sm:flex-row gap-md">
-<input class="flex-1 bg-surface-container-low border-0 border-b-2 border-primary/20 text-on-surface py-sm px-base focus:ring-0 focus:border-primary transition-all placeholder:text-on-surface-variant/40" placeholder="professional@company.com" type="email"/>
-<button class="bg-primary text-on-primary font-label-md px-lg py-sm transition-all hover:brightness-110 active:scale-95 shadow-lg shadow-primary/20" type="submit">
-                            SUBSCRIBE
-                        </button>
-</form>
-<p class="text-xs text-on-surface-variant/60 mt-md font-label-sm">Join 12,000+ engineers and AI strategists.</p>
-</div>
-</div>
+<main id="main" tabindex="-1">
+<section class="wrap lead"><span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span><h1>Blog</h1><p>Notes from building automations and AI systems</p></section>
+<section class="wrap"><ul class="posts">
+<li><p class="muted meta"><i class="occ" aria-hidden="true"></i>26 Jun 2026 · AI strategy</p><h2><a href="/the-future-of-ai-automation.html">The Future of AI Automation: What Actually Changes for Businesses in 2026</a></h2><p>The biggest shift in 2026 is that automation stopped being a set of rigid if-this-then-that rules and started making decisions.</p></li>
+<li><p class="muted meta"><i class="note" aria-hidden="true"></i>20 Jun 2026 · Security</p><h2><a href="/prompt-injection-securing-the-new-attack-surface.html">Prompt Injection: Securing the New Attack Surface in 2026</a></h2><p>Prompt injection is at the top of the OWASP list of security risks for LLM applications, as LLM01.</p></li>
+<li><p class="muted meta"><i class="occ" aria-hidden="true"></i>12 Jun 2026 · AI strategy</p><h2><a href="/the-cost-of-intelligence-optimizing-llm-spend.html">The Cost of Intelligence: Optimizing LLM Spend in 2026</a></h2><p>Three levers can lower an AI API bill in 2026: prompt caching, model routing, and batch processing.</p></li>
+<li><p class="muted meta"><i class="vac" aria-hidden="true"></i>4 Jun 2026 · Guide</p><h2><a href="/building-your-first-ai-agent.html">Building Your First AI Agent in 2026 (No Python Required)</a></h2><p>You can build a working AI agent in 2026 without writing a single framework from scratch.</p></li>
+</ul></section>
+<section class="close wrap">
+<h2>Tell me what takes your team too long</h2>
+<p class="actions"><a class="btn" href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer">Book a call</a><a class="text" href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a></p>
 </section>
 </main>
-<!-- Footer Component -->
-<footer class="w-full mt-auto bg-surface-container-lowest border-t border-white/5">
-<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-16 grid grid-cols-1 md:grid-cols-4 gap-gutter">
-<div class="flex flex-col gap-4">
-<div class="text-headline-md font-headline-md text-primary">Jerric AI</div>
-<p class="text-label-sm font-label-sm text-on-surface-variant">© 2024 Jerric AI. Precision Automation for the generative era.</p>
-</div>
-<div>
-<h4 class="font-label-md text-primary mb-6 uppercase tracking-wider">Services</h4>
-<nav class="flex flex-col gap-3">
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="services.html">AI Automation</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="services.html">Multi Agent Workflows</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="services.html">Chatbots and Voice Agents</a>
-</nav>
-</div>
-<div>
-<h4 class="font-label-md text-primary mb-6 uppercase tracking-wider">Resources</h4>
-<nav class="flex flex-col gap-3">
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="blog.html">Blog</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="https://www.youtube.com/channel/UC55Lfp7AdVFDsCbXPhcxjHw" target="_blank" rel="noopener noreferrer">YouTube</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="privacy-policy.html">Privacy Policy</a>
-</nav>
-</div>
-<div>
-<h4 class="font-label-md text-primary mb-6 uppercase tracking-wider">Contact</h4>
-<nav class="flex flex-col gap-3">
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/jerricbarrameda" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="https://www.facebook.com/jerricautomate" target="_blank" rel="noopener noreferrer">Facebook</a>
-</nav>
-</div>
-</div>
+<footer class="wrap">
+<div class="logo"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric AI</span></div>
+<p><a href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a></p>
+<p class="links"><a href="https://www.linkedin.com/in/jerricbarrameda" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/jerricautomate" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/channel/UC55Lfp7AdVFDsCbXPhcxjHw" target="_blank" rel="noopener noreferrer">YouTube</a><a href="/privacy-policy.html">Privacy policy</a></p>
+<p class="muted">© 2026 Jerric Barrameda</p>
 </footer>
-<script>
-        // Micro-interactions for hover effects
-        document.querySelectorAll('.glass-panel').forEach(card => {
-            card.addEventListener('mousemove', e => {
-                const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                card.style.setProperty('--mouse-x', `${x}px`);
-                card.style.setProperty('--mouse-y', `${y}px`);
-            });
-        });
-
-        // Simple scroll reveal
-        const revealOnScroll = () => {
-            const articles = document.querySelectorAll('article');
-            articles.forEach(article => {
-                const top = article.getBoundingClientRect().top;
-                if(top < window.innerHeight - 100) {
-                    article.classList.add('opacity-100', 'translate-y-0');
-                    article.classList.remove('opacity-0', 'translate-y-10');
-                }
-            });
-        };
-
-        window.addEventListener('scroll', revealOnScroll);
-        // Initial state for reveal
-        document.querySelectorAll('article').forEach(a => a.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700'));
-        revealOnScroll();
-    </script>
-<script src="animations.js"></script>
-</body></html>
+</body>
+</html>

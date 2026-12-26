@@ -1,0 +1,3 @@
+{
+  "redirects": [{ "source": "/youtube.html", "destination": "/", "permanent": false }]
+}

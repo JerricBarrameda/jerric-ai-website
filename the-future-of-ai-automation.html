@@ -1,205 +1,85 @@
-<!DOCTYPE html>
-<html class="dark" lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>The Future of AI Automation in 2026 | Jerric AI</title>
-<meta name="description" content="How autonomous agents and self-running workflows are reshaping how small businesses operate in 2026, and what to build first using Make.com, n8n, and GPT-4o."/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/post.min.css"/>
-<style>
-.glass-panel{background:rgba(26,143,140,0.05);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1);}
-::-webkit-scrollbar{width:6px;}::-webkit-scrollbar-track{background:#131313;}::-webkit-scrollbar-thumb{background:#72d7d3;border-radius:10px;}
-.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;vertical-align:middle;}
-.prose-lead{font-size:1.15rem;line-height:1.75;color:#bdc9c8;font-weight:500;border-left:3px solid #72d7d3;padding-left:1.25rem;margin:2rem 0;}
-.prose-h2{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:600;color:#e5e2e1;margin:2.75rem 0 1rem;padding-bottom:0.5rem;border-bottom:1px solid rgba(255,255,255,0.07);}
-.prose-h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:600;color:#72d7d3;margin:2rem 0 0.75rem;}
-.prose-p{font-size:1.05rem;line-height:1.8;color:#bdc9c8;margin:1.25rem 0;}
-.prose-p strong{color:#e5e2e1;}
-.prose-ul{margin:1.25rem 0 1.25rem 1rem;space-y:0.5rem;}
-.prose-ul li{position:relative;padding-left:1.5rem;color:#bdc9c8;line-height:1.7;margin-bottom:0.5rem;}
-.prose-ul li::before{content:'';position:absolute;left:0;top:0.65em;width:6px;height:6px;background:#72d7d3;border-radius:50%;}
-.prose-ul li strong{color:#e5e2e1;}
-.prose-ol{margin:1.25rem 0 1.25rem 1.5rem;counter-reset:item;}
-.prose-ol li{position:relative;padding-left:0.5rem;color:#bdc9c8;line-height:1.7;margin-bottom:0.75rem;counter-increment:item;list-style-type:decimal;}
-.prose-ol li::marker{color:#72d7d3;font-family:'JetBrains Mono',monospace;font-size:0.9em;}
-.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.4s cubic-bezier(0.16,1,0.3,1);}
-.faq-item.open .faq-answer{max-height:400px;}
-.faq-icon{transition:transform 0.3s ease;}
-.faq-item.open .faq-icon{transform:rotate(45deg);}
-</style>
-<link rel="stylesheet" href="animations.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Future of AI Automation: What Actually Changes for Businesses in 2026 | Jerric AI</title>
+<meta name="description" content="The biggest shift in 2026 is that automation stopped being a set of rigid if-this-then-that rules and started making decisions.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Future of AI Automation: What Actually Changes for Businesses in 2026 | Jerric AI">
+<meta property="og:description" content="The biggest shift in 2026 is that automation stopped being a set of rigid if-this-then-that rules and started making decisions.">
+<meta property="og:url" content="https://www.jerricbarrameda.site/the-future-of-ai-automation.html">
+<meta property="og:image" content="https://www.jerricbarrameda.site/assets/scene-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.jerricbarrameda.site/the-future-of-ai-automation.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:ital,wght@0,500;1,500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/site.js" onerror="document.documentElement.classList.add('no-site')"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body class="bg-background text-on-surface font-body-md overflow-x-hidden max-w-full selection:bg-primary selection:text-on-primary">
-<header class="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between p-4 sm:p-5">
-<a href="index.html" class="flex items-center gap-2">
-<svg width="26" height="26" viewBox="0 0 256 256" fill="#ffffff"><path d="M 256 256 L 128 256 L 0 128 L 128 128 Z M 256 128 L 128 128 L 0 0 L 128 0 Z"></path></svg>
-<span class="text-white text-2xl italic" style="font-family:'Playfair Display', serif;">Jerric AI</span>
-</a>
-<nav class="hidden md:flex absolute left-1/2 -translate-x-1/2 bg-white/20 backdrop-blur-md border border-white/30 rounded-full px-2 py-2 items-center gap-1">
-<a href="index.html" class="text-white/80 hover:bg-white/20 hover:text-white transition-colors px-4 py-1.5 rounded-full text-sm font-medium">About</a>
-<a href="services.html" class="text-white/80 hover:bg-white/20 hover:text-white transition-colors px-4 py-1.5 rounded-full text-sm font-medium">Services</a>
-<a href="blog.html" class="text-white px-4 py-1.5 rounded-full text-sm font-medium">Blog</a>
-<a href="youtube.html" class="text-white/80 hover:bg-white/20 hover:text-white transition-colors px-4 py-1.5 rounded-full text-sm font-medium">YouTube</a>
-</nav>
-<a href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer" class="hidden md:block bg-[#72d7d3] text-[#003736] text-sm font-semibold px-6 py-2.5 rounded-full hover:bg-white transition-colors">Book a Call</a>
-<button id="jerric-nav-toggle" aria-label="Open menu" class="md:hidden text-white p-2">
-<svg id="jerric-nav-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
-<svg id="jerric-nav-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="6" y1="18" x2="18" y2="6"></line></svg>
-</button>
-<div id="jerric-nav-mobile" class="hidden md:hidden absolute top-full left-4 right-4 mt-2 bg-black/90 backdrop-blur-md border border-white/20 rounded-2xl p-3 flex flex-col gap-1">
-<a href="index.html" class="text-white/80 hover:bg-white/10 hover:text-white transition-colors px-4 py-2.5 rounded-lg text-sm font-medium">About</a>
-<a href="services.html" class="text-white/80 hover:bg-white/10 hover:text-white transition-colors px-4 py-2.5 rounded-lg text-sm font-medium">Services</a>
-<a href="blog.html" class="bg-white/10 text-white px-4 py-2.5 rounded-lg text-sm font-medium">Blog</a>
-<a href="youtube.html" class="text-white/80 hover:bg-white/10 hover:text-white transition-colors px-4 py-2.5 rounded-lg text-sm font-medium">YouTube</a>
-<a href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer" class="bg-[#72d7d3] text-[#003736] text-sm font-semibold px-4 py-2.5 rounded-lg text-center mt-1">Book a Call</a>
-</div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="logo" href="/"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric AI</span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
+<nav id="site-nav"><a href="/#work">Work</a><a href="/services.html">Services</a><a href="/blog.html" aria-current="page">Blog</a></nav>
+<a class="btn" href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer">Book a call</a>
 </header>
-<script>
-(function(){
-  var btn = document.getElementById('jerric-nav-toggle');
-  var menu = document.getElementById('jerric-nav-mobile');
-  var iconOpen = document.getElementById('jerric-nav-icon-open');
-  var iconClose = document.getElementById('jerric-nav-icon-close');
-  if (!btn || !menu) return;
-  btn.addEventListener('click', function(){
-    var isOpen = !menu.classList.contains('hidden');
-    menu.classList.toggle('hidden');
-    iconOpen.classList.toggle('hidden');
-    iconClose.classList.toggle('hidden');
-    btn.setAttribute('aria-label', isOpen ? 'Open menu' : 'Close menu');
-  });
-})();
-</script>
-<main class="relative z-10 pt-24">
+<main id="main" tabindex="-1">
+<article class="post wrap">
+<p><a href="/blog.html">Back to blog</a></p>
+<h1>The Future of AI Automation: What Actually Changes for Businesses in 2026</h1>
+<p class="muted meta"><i class="occ" aria-hidden="true"></i>26 Jun 2026 · AI strategy · Jerric Barrameda</p>
+<p>The biggest shift in 2026 is that automation stopped being a set of rigid if-this-then-that rules and started making decisions. Gartner forecast that 40% of enterprise applications would include task-specific AI agents by 2026, up from less than 5% in 2025 (<a href="https://itbrief.news/story/ai-agents-to-power-40-of-enterprise-apps-by-2026-says-gartner" target="_blank" rel="noopener noreferrer">IT Brief</a>). In an April 2025 PwC survey of 308 senior US business leaders, 79% said their organizations were already using AI agents (<a href="https://www.digitalcommerce360.com/2025/07/09/ai-agents-us-business-pwc-survey-data/" target="_blank" rel="noopener noreferrer">Digital Commerce 360</a>). For a small business, this means self-running systems no longer have to start with a dev team.</p>
 
-<!-- Article Header -->
-<header class="px-margin-mobile md:px-margin-desktop py-xl max-w-[1440px] mx-auto">
-<div class="max-w-3xl mx-auto">
-<a href="blog.html" class="inline-flex items-center gap-xs text-on-surface-variant hover:text-primary text-label-sm font-label-sm transition-colors mb-lg">
-<span class="material-symbols-outlined text-sm">arrow_back</span> Back to Blog
-</a>
-<div class="flex items-center gap-md mb-md">
-<span class="text-label-sm font-label-sm text-primary uppercase tracking-widest px-sm py-base border border-primary/30 bg-primary/5">AI Strategy</span>
-<span class="text-on-surface-variant text-label-sm font-label-sm">26 JUN 2026</span>
-<span class="text-on-surface-variant text-label-sm font-label-sm">· 4 min read</span>
-</div>
-<h1 class="text-headline-xl-mobile md:text-headline-xl font-headline-xl text-on-surface leading-tight mb-md reveal">The Future of AI Automation: What Actually Changes for Businesses in 2026</h1>
-<div class="flex items-center gap-sm pt-md border-t border-white/5">
-<div class="w-8 h-8 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center">
-<span class="material-symbols-outlined text-primary text-sm">person</span>
-</div>
-<span class="text-label-md font-label-md text-on-surface">Jerric Barrameda</span>
-<span class="text-on-surface-variant text-label-sm">· Jerric AI</span>
-</div>
-</div>
-</header>
 
-<!-- Divider -->
-<div class="px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto">
-<div class="h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent mb-xl"></div>
-</div>
 
-<!-- Article Body -->
-<article class="px-margin-mobile md:px-margin-desktop pb-xl max-w-3xl mx-auto">
-<p class="prose-lead reveal">The biggest shift in 2026 is that automation stopped being a set of rigid if-this-then-that rules and started making decisions. By 2026, roughly 40% of enterprise applications include AI agents, and 79% of companies report agents are already in use somewhere in their operations. For a small business, this means the same self-running systems that used to need a dev team now take an afternoon to build.</p>
 
-<!-- Featured image — replace with <img src="..." alt="..." class="w-full rounded-lg"> when ready -->
-<div class="reveal my-lg w-full flex flex-col items-center justify-center gap-xs border-2 border-dashed border-primary/20 bg-primary/5 rounded-lg" style="height:420px;">
-  <span class="material-symbols-outlined" style="font-size:3rem;color:rgba(114,215,211,0.35);">image</span>
-  <span class="text-label-sm font-label-sm uppercase tracking-widest" style="color:rgba(114,215,211,0.35);">Image coming soon</span>
-</div>
-
-<p class="prose-p reveal">I build automation systems for a living, so I want to cut through the noise. A lot of &quot;future of AI&quot; writing reads like a pitch deck. This is the version I would give a client who runs a repair shop or an HVAC company and just wants to know what to actually do.</p>
-<h2 class="prose-h2 reveal">What is AI automation in 2026?</h2>
-<p class="prose-p reveal">AI automation in 2026 is the practice of connecting a language model to your tools so it can carry out multi-step tasks on its own, not just answer questions. Instead of a person copying data between an inbox, a CRM, and a spreadsheet, a workflow reads the email, decides what it means, updates the record, and sends the follow-up. The model handles the judgment, and the automation platform handles the plumbing.</p>
-<p class="prose-p reveal">The difference from older automation is judgment. A 2018 Zapier zap could move data when a trigger fired. It could not read a messy customer email and decide whether it was a complaint, a new lead, or an invoice question. A 2026 workflow built in Make.com or n8n with GPT-4o sitting in the middle can.</p>
-<h2 class="prose-h2 reveal">Why does this matter now and not two years ago?</h2>
-<p class="prose-p reveal">Two things changed at once: agents got reliable enough to trust with real work, and the cost of running them collapsed. GPT-4o sits at around $2.50 per million input tokens in 2026, and Google&#x27;s Gemini 3.1 Flash dropped to roughly $0.10 per million input tokens. That is close to a 99.7% price reduction on inference in three years. Work that was too expensive to automate in 2024 is now cheap enough to run on every email that hits your inbox.</p>
-<p class="prose-p reveal">The adoption numbers back this up. Around 66% of companies using AI agents report measurable productivity gains, and 88% of executives plan to increase AI budgets because of agent projects. The interesting gap is execution. About 80% of applications now embed an agent, but only 31% of organizations run one in real production. Most companies are stuck in pilots. That gap is the whole opportunity for anyone who can actually ship.</p>
-<h2 class="prose-h2 reveal">What does a real AI automation look like?</h2>
-<p class="prose-p reveal">Here is one I run. A lead-capture system for a service business works like this:</p>
-<ol class="prose-ol">
+<p>I build automation systems for a living, so I want to cut through the noise. A lot of &quot;future of AI&quot; writing reads like a pitch deck. This is the version I would give a client who runs a repair shop or an HVAC company and just wants to know what to actually do.</p>
+<h2>What is AI automation in 2026?</h2>
+<p>AI automation in 2026 is the practice of connecting a language model to your tools so it can carry out multi-step tasks on its own, not just answer questions. Instead of a person copying data between an inbox, a CRM, and a spreadsheet, a workflow reads the email, decides what it means, updates the record, and sends the follow-up. The model handles the judgment, and the automation platform handles the plumbing.</p>
+<p>The difference from older automation is judgment. A 2018 Zapier zap could move data when a trigger fired. It could not read a messy customer email and decide whether it was a complaint, a new lead, or an invoice question. A 2026 workflow built in Make.com or n8n with GPT-4o sitting in the middle can.</p>
+<h2>Why does this matter now and not two years ago?</h2>
+<p>Two things changed at once: agents became reliable enough for me to give them real work, and the cost of running them fell sharply. GPT-4 launched in 2023 at <a href="https://openai.com/index/gpt-4-research/" target="_blank" rel="noopener noreferrer">$0.03 per thousand input tokens</a>, or $30 per million. <a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noopener noreferrer">OpenAI now lists GPT-4o</a> at $2.50 per million input tokens, and <a href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener noreferrer">Google lists Gemini 3.1 Flash-Lite</a>, a much smaller model, at $0.25. Work that was too expensive to automate can now be cheap enough to run on every email that hits your inbox.</p>
+<p>Among the companies in that PwC survey that had adopted agents, <a href="https://www.digitalcommerce360.com/2025/07/09/ai-agents-us-business-pwc-survey-data/" target="_blank" rel="noopener noreferrer">66% reported measurable business value</a>, especially productivity gains, and 88% of the executives surveyed said their companies planned to increase AI budgets over the next 12 months. Saying a company uses agents is not the same as running one in daily work, and closing that gap is the opportunity for anyone who can actually ship.</p>
+<h2>What does a real AI automation look like?</h2>
+<p>Here is one I run. A lead-capture system for a service business works like this:</p>
+<ol>
 <li>A message comes in from a website form, Instagram, or WhatsApp.</li>
 <li>A VAPI voice agent or a chatbot built on GPT-4o qualifies the lead by asking a few questions.</li>
 <li>Make.com logs the answers into the CRM and tags the lead by intent.</li>
 <li>A follow-up sequence fires on a 30, 60, and 90 day schedule so nobody gets forgotten.</li>
 </ol>
-<p class="prose-p reveal">No one touches it after setup. In a previous role I built a similar suite for a repair company: a smart email sorter handling 50 to 100 emails a day, a job-status tracker, an invoice generator, and follow-up sequences. It saved more than 15 hours a week and removed missed follow-ups completely. That is the shape of the future, and it is already buildable with no-code and low-code tools.</p>
-<h2 class="prose-h2 reveal">What will most businesses automate first in 2026?</h2>
-<p class="prose-p reveal">Most businesses start with the work that is repetitive, rule-heavy, and a known bottleneck. The highest-return first projects I see are:</p>
-<ul class="prose-ul">
-<li><strong>Inbox triage.</strong> An AI email sorter that reads, categorizes, and drafts responses cuts reply time from hours to minutes.</li>
+<p>No one touches it after setup. In a previous role I built a similar suite for a repair company: a smart email sorter, a job-status tracker, an invoice generator, and follow-up sequences. That is the shape of the future, and it is already buildable with no-code and low-code tools.</p>
+<h2>What will most businesses automate first in 2026?</h2>
+<p>I suggest starting with the work that is repetitive, rule-heavy, and a known bottleneck. The highest-return first projects I see are:</p>
+<ul>
+<li><strong>Inbox triage.</strong> An AI email sorter that reads, categorizes, and drafts responses, so replies go out sooner.</li>
 <li><strong>Lead capture and follow-up.</strong> 24/7 chatbots and voice agents that qualify leads and route them into a CRM so none slip through.</li>
 <li><strong>Content production.</strong> Self-running pipelines that generate, schedule, and publish social posts with AI copywriting and Make.com.</li>
 <li><strong>Reporting.</strong> Job tracking and client dashboards in Airtable or Google Sheets that update themselves.</li>
 </ul>
-<p class="prose-p reveal">The pattern is the same every time. Map the process, find the manual step that eats hours, and replace it with a workflow that runs itself.</p>
-<h2 class="prose-h2 reveal">What separates automation that works from automation that fails?</h2>
-<p class="prose-p reveal">The research on this is clear, and it matches what I see on the ground. Among successful agent deployments, 94% have a named owner with budget authority and a measurable target, 87% run automated checks on every prompt or tool change before it ships, and 81% scope the agent to a single workflow with a clear pass-or-fail outcome.</p>
-<p class="prose-p reveal">The lesson: do not try to automate everything at once. Pick one workflow with a binary success test, give it an owner, and test it before you trust it. The teams that fail are the ones that buy an &quot;AI platform&quot; and hope a strategy appears. The teams that win pick one painful task and kill it.</p>
-<h2 class="prose-h2 reveal">What should you do next?</h2>
-<p class="prose-p reveal">Start by mapping a single process that wastes time every week. Write down each manual step, then ask which step needs judgment and which is pure copy-paste. The copy-paste steps go to Make.com or n8n. The judgment step goes to GPT-4o. Build it small, test it on real data, and document it as an SOP so your team can actually adopt it.</p>
-<p class="prose-p reveal">The future of AI automation is not a robot taking your job. It is a quiet system that handles the busywork so the people stay on the work that needs a human.</p>
+<p>The pattern is the same every time. Map the process, find the manual step that eats hours, and replace it with a workflow that runs itself.</p>
+<h2>What separates automation that works from automation that fails?</h2>
+<p>From what I see on the ground, the deployments that work have a named owner with a measurable target, checks that run before a prompt or tool change ships, and a single workflow with a clear pass-or-fail outcome.</p>
+<p>The lesson: do not try to automate everything at once. Pick one workflow with a binary success test, give it an owner, and test it before you trust it. Do not buy an &quot;AI platform&quot; and hope a strategy appears. Pick one painful task and remove it.</p>
+<h2>What should you do next?</h2>
+<p>Start by mapping a single process that wastes time every week. Write down each manual step, then ask which step needs judgment and which is pure copy-paste. The copy-paste steps go to Make.com or n8n. The judgment step goes to GPT-4o. Build it small, test it on real data, and document it as an SOP so your team can actually adopt it.</p>
+<p>The future of AI automation is not a robot taking your job. It is a quiet system that handles the busywork so the people stay on the work that needs a human.</p>
 </article>
-
-
-
-<!-- CTA -->
-<section class="px-margin-mobile md:px-margin-desktop pb-xl max-w-3xl mx-auto">
-<div class="glass-panel rounded-xl p-lg text-center reveal">
-<h3 class="text-headline-md font-headline-md text-on-surface mb-sm">Want systems like this for your business?</h3>
-<p class="text-on-surface-variant text-body-md mb-md">Book a discovery call and let's build your first AI automation together.</p>
-<a href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-xs bg-primary text-on-primary px-lg py-sm font-label-md hover:opacity-90 transition-all rounded-lg">
-Book a Consultation <span class="material-symbols-outlined">arrow_forward</span>
-</a>
-</div>
+<section class="close wrap">
+<h2>Tell me what takes your team too long</h2>
+<p class="actions"><a class="btn" href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer">Book a call</a><a class="text" href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a></p>
 </section>
-
 </main>
-<footer class="w-full mt-auto bg-surface-container-lowest border-t border-white/5">
-<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-16 grid grid-cols-1 md:grid-cols-4 gap-gutter">
-<div class="flex flex-col gap-4">
-<div class="text-headline-md font-headline-md text-primary">Jerric AI</div>
-<p class="text-label-sm font-label-sm text-on-surface-variant">© 2024 Jerric AI. Precision Automation for the generative era.</p>
-</div>
-<div>
-<h4 class="font-label-md text-primary mb-6 uppercase tracking-wider">Services</h4>
-<nav class="flex flex-col gap-3">
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="services.html">AI Automation</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="services.html">Multi Agent Workflows</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="services.html">Chatbots and Voice Agents</a>
-</nav>
-</div>
-<div>
-<h4 class="font-label-md text-primary mb-6 uppercase tracking-wider">Resources</h4>
-<nav class="flex flex-col gap-3">
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="blog.html">Blog</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="https://www.youtube.com/channel/UC55Lfp7AdVFDsCbXPhcxjHw" target="_blank" rel="noopener noreferrer">YouTube</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="privacy-policy.html">Privacy Policy</a>
-</nav>
-</div>
-<div>
-<h4 class="font-label-md text-primary mb-6 uppercase tracking-wider">Contact</h4>
-<nav class="flex flex-col gap-3">
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="https://www.linkedin.com/in/jerricbarrameda" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-colors" href="https://www.facebook.com/jerricautomate" target="_blank" rel="noopener noreferrer">Facebook</a>
-</nav>
-</div>
-</div>
+<footer class="wrap">
+<div class="logo"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric AI</span></div>
+<p><a href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a></p>
+<p class="links"><a href="https://www.linkedin.com/in/jerricbarrameda" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/jerricautomate" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/channel/UC55Lfp7AdVFDsCbXPhcxjHw" target="_blank" rel="noopener noreferrer">YouTube</a><a href="/privacy-policy.html">Privacy policy</a></p>
+<p class="muted">© 2026 Jerric Barrameda</p>
 </footer>
-<script src="animations.js"></script>
-<script>
-function toggleFaq(item) {
-  const isOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
-  if (!isOpen) item.classList.add('open');
-}
-</script>
 </body>
 </html>
