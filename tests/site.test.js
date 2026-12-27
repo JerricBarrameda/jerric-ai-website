@@ -55,10 +55,27 @@ test('every internal href and src resolves to a file or an id', () => {
   }
 });
 
-test('the 404 page leads home and to booking, with root paths only', () => {
+test('the 404 page leads home and to email, with root paths only', () => {
   const main = part(pages['404.html'] ?? '', 'main') ?? '';
   assert.match(main, /href="\/"/);
-  assert.match(main, /href="https:\/\/calendar\.app\.google\/EJRJKYmPR8bZQxyt6"/);
+  assert.match(main, /href="mailto:connect@jerricbarrameda\.site"/);
   // Vercel serves this file at any depth, so a relative path would break
   assert.doesNotMatch(pages['404.html'] ?? '', /(?:href|src)="(?!\/|https?:|mailto:|#)/);
+});
+
+test('nothing is left of the property sales site', () => {
+  const files = { ...pages, 'chat.js': readFileSync(new URL('chat.js', root), 'utf8'), 'api/chat.js': readFileSync(new URL('api/chat.js', root), 'utf8') };
+  for (const [f, text] of Object.entries(files)) {
+    assert.doesNotMatch(text, /calendar\.app\.google|book a call|assets\/shots|sample data|real estate teams|quoted after/i, f);
+  }
+});
+
+test('the shared title and description match the page’s own', () => {
+  for (const [f, html] of Object.entries(pages)) {
+    if (f === '404.html') continue;
+    const get = re => html.match(re)?.[1];
+    assert.match(get(/<title>([^<]+)/), /Jerric Barrameda/, f);
+    assert.equal(get(/og:title" content="([^"]+)/), get(/<title>([^<]+)/), f);
+    assert.equal(get(/og:description" content="([^"]+)/), get(/name="description" content="([^"]+)/), f);
+  }
 });

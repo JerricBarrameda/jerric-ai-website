@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 600" width="1320" height="600" role="img" aria-labelledby="t d" fill="#f6f9f7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Internal staff hub</title>
+<desc id="d">Three kinds of source feed the hub. A read-only exporter copies the scorecard database each day, a connector pulls AppFolio figures each hour, and automations report each run. Scorecard copies are kept in R2; figures, guides and run status are in D1. The hub pages, built in Next.js, show executive figures and data to fix, system status, and an assistant with read-only tools. A router with one address checks the company sign-in and passes staff only to the apps they may open. The router and the hub core are a shared base led by a teammate. Decision 1: the hub reads a copy of the scorecard, and a test fails if the exporter gains a write statement. Decision 2: the assistant sees only what the asker can open.</desc>
+<defs>
+<linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="600"><stop offset="0" stop-color="#123230"/><stop offset="0.34" stop-color="#1f4d49"/><stop offset="0.62" stop-color="#3d635a"/><stop offset="0.74" stop-color="#52634f"/><stop offset="0.86" stop-color="#1c3b39"/><stop offset="1" stop-color="#122b2a"/></linearGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5a55"/><stop offset="1" stop-color="#17393a"/></linearGradient>
+<linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17403e"/><stop offset="1" stop-color="#0f2a2a"/></linearGradient>
+<linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0.3" stop-color="#17403e" stop-opacity="0"/><stop offset="0.62" stop-color="#17403e" stop-opacity="0.62"/><stop offset="1" stop-color="#0f2a2a" stop-opacity="0.8"/></linearGradient>
+<radialGradient id="gg"><stop offset="0" stop-color="#7d9180" stop-opacity="0.42"/><stop offset="0.4" stop-color="#7d9180" stop-opacity="0.25"/><stop offset="0.75" stop-color="#7d9180" stop-opacity="0.06"/><stop offset="1" stop-color="#7d9180" stop-opacity="0"/></radialGradient>
+<radialGradient id="ga"><stop offset="0" stop-color="#e6bd72" stop-opacity="0.5"/><stop offset="0.25" stop-color="#e6bd72" stop-opacity="0.39"/><stop offset="0.5" stop-color="#e6bd72" stop-opacity="0.18"/><stop offset="0.75" stop-color="#e6bd72" stop-opacity="0.05"/><stop offset="1" stop-color="#e6bd72" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop offset="0" stop-color="#72d7d3" stop-opacity="0.46"/><stop offset="0.25" stop-color="#72d7d3" stop-opacity="0.36"/><stop offset="0.5" stop-color="#72d7d3" stop-opacity="0.17"/><stop offset="0.75" stop-color="#72d7d3" stop-opacity="0.05"/><stop offset="1" stop-color="#72d7d3" stop-opacity="0"/></radialGradient>
+<linearGradient id="own" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbf7" stop-opacity="0.24"/><stop offset="0.5" stop-color="#cfeae5" stop-opacity="0.11"/><stop offset="1" stop-color="#cfeae5" stop-opacity="0.15"/></linearGradient>
+<linearGradient id="out" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbf7" stop-opacity="0.13"/><stop offset="1" stop-color="#cfeae5" stop-opacity="0.06"/></linearGradient>
+<linearGradient id="note" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ee" stop-opacity="0.12"/><stop offset="1" stop-color="#0c2222" stop-opacity="0.16"/></linearGradient>
+<linearGradient id="store" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a9f9b" stop-opacity="0.5"/><stop offset="0.55" stop-color="#23807d" stop-opacity="0.5"/><stop offset="1" stop-color="#23807d" stop-opacity="0.56"/></linearGradient>
+<linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#666b6b" stop-opacity="0.88"/><stop offset="1" stop-color="#545a5a" stop-opacity="0.9"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="0.4" stop-color="#fff" stop-opacity="0.3"/><stop offset="0.75" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="eo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.46"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.14"/><stop offset="1" stop-color="#fff" stop-opacity="0.24"/></linearGradient>
+<linearGradient id="es" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9fffb" stop-opacity="0.95"/><stop offset="0.45" stop-color="#72d7d3" stop-opacity="0.5"/><stop offset="1" stop-color="#72d7d3" stop-opacity="0.75"/></linearGradient>
+<linearGradient id="eb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="0.5" stop-color="#c9cdcc" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0.4"/></linearGradient>
+<pattern id="rib" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="3" height="8" fill="#101818" opacity=".2"/></pattern>
+<clipPath id="c"><rect x="32" y="62" width="212" height="104" rx="12"/><rect x="32" y="187" width="212" height="104" rx="12"/><rect x="32" y="312" width="212" height="104" rx="12"/><rect x="293" y="62" width="212" height="104" rx="12"/><rect x="293" y="187" width="212" height="104" rx="12"/><rect x="293" y="312" width="212" height="104" rx="12"/><rect x="554" y="62" width="212" height="104" rx="12"/><rect x="554" y="187" width="212" height="229" rx="12"/><rect x="815" y="62" width="212" height="104" rx="12"/><rect x="815" y="187" width="212" height="104" rx="12"/><rect x="815" y="312" width="212" height="104" rx="12"/><rect x="1076" y="62" width="212" height="229" rx="12"/><rect x="1076" y="322" width="212" height="94" rx="12"/><rect x="32" y="468" width="612" height="108" rx="12"/><rect x="676" y="468" width="612" height="108" rx="12"/></clipPath><clipPath id="ct"><rect x="803" y="52" width="236" height="374" rx="16"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#e3ece8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M9 1L1 5L9 9" fill="none" stroke="#e3ece8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="frost"><rect width="1320" height="600" fill="url(#sky)"/><rect width="1320" height="600" fill="url(#sb)"/><ellipse cx="85.7" cy="420" rx="55.5" ry="216" fill="url(#gg)"/><ellipse cx="258.6" cy="420" rx="64.8" ry="216" fill="url(#gg)"/><ellipse cx="422.6" cy="420" rx="74.3" ry="216" fill="url(#gg)"/><ellipse cx="639.3" cy="420" rx="56.5" ry="216" fill="url(#gg)"/><ellipse cx="847.9" cy="420" rx="65.3" ry="216" fill="url(#gg)"/><ellipse cx="1002.4" cy="420" rx="55.5" ry="216" fill="url(#gg)"/><ellipse cx="1195.1" cy="420" rx="70.5" ry="216" fill="url(#gg)"/><circle cx="24" cy="517" r="48.4" fill="url(#ga)"/><circle cx="213.2" cy="347.8" r="55.2" fill="url(#ga)"/><circle cx="568.9" cy="359.9" r="47.7" fill="url(#ga)"/><circle cx="588.9" cy="382.9" r="41.9" fill="url(#ga)"/><circle cx="588.9" cy="520.9" r="63.1" fill="url(#ga)"/><circle cx="767.7" cy="278.9" r="57.5" fill="url(#ga)"/><circle cx="767.7" cy="324.9" r="40.6" fill="url(#ga)"/><circle cx="747.7" cy="370.9" r="52.7" fill="url(#ga)"/><circle cx="707.7" cy="393.9" r="56.5" fill="url(#ga)"/><circle cx="767.7" cy="393.9" r="54.9" fill="url(#ga)"/><circle cx="1029.9" cy="330.3" r="54.6" fill="url(#ga)"/><circle cx="1049.9" cy="330.3" r="62.1" fill="url(#ga)"/><circle cx="1049.9" cy="353.3" r="53" fill="url(#ga)"/><circle cx="1049.9" cy="376.3" r="42.8" fill="url(#ga)"/><circle cx="1049.9" cy="399.3" r="43.9" fill="url(#ga)"/><circle cx="1049.9" cy="445.3" r="49.1" fill="url(#ga)"/><circle cx="1109.9" cy="445.3" r="58.6" fill="url(#ga)"/><circle cx="1149.9" cy="468.3" r="52.8" fill="url(#ga)"/><circle cx="1277.6" cy="390.3" r="52.4" fill="url(#ga)"/><circle cx="1257.6" cy="482.3" r="39.1" fill="url(#ga)"/><circle cx="1257.6" cy="505.3" r="57.1" fill="url(#ga)"/><circle cx="1257.6" cy="528.3" r="43.5" fill="url(#ga)"/><rect width="1320" height="600" fill="#123230" opacity=".42"/></g>
+</defs>
+<rect width="1320" height="600" fill="url(#sky)"/>
+<g><path d="M8 279.4h129.9V600h-129.9zM138.4 249.1h143.9V600h-143.9zM297.3 130.1h108.6V600h-108.6zM415.9 249.8h167.3V600h-167.3zM594.2 224.9h171V600h-171zM776.5 182.6h118.1V600h-118.1zM907.7 292.8h154.3V600h-154.3zM1071.7 170.7h108V600h-108zM1189 153.4h123V600h-123z" fill="url(#far)"/><path d="M8 292h66.2V600h-66.2zM97.2 306.8h140.6V600h-140.6zM279.4 300.3h113V600h-113zM452.9 341.9h173.9V600h-173.9zM651.7 260.9h174.8V600h-174.8zM869.2 326.8h121.6V600h-121.6zM1013.9 312.3h154.7V600h-154.7zM1221.6 349.3h90.4V600h-90.4z" fill="url(#near)"/><path d="M20 329h8v9.6h-8zM40 352h8v9.6h-8zM40 375h8v9.6h-8zM20 467h8v9.6h-8zM20 513h8v9.6h-8zM149.2 320.8h8v9.6h-8zM169.2 320.8h8v9.6h-8zM189.2 320.8h8v9.6h-8zM209.2 343.8h8v9.6h-8zM109.2 366.8h8v9.6h-8zM129.2 366.8h8v9.6h-8zM129.2 389.8h8v9.6h-8zM149.2 389.8h8v9.6h-8zM209.2 389.8h8v9.6h-8zM129.2 412.8h8v9.6h-8zM189.2 412.8h8v9.6h-8zM149.2 458.8h8v9.6h-8zM169.2 458.8h8v9.6h-8zM129.2 481.8h8v9.6h-8zM189.2 481.8h8v9.6h-8zM129.2 504.8h8v9.6h-8zM169.2 504.8h8v9.6h-8zM209.2 504.8h8v9.6h-8zM149.2 527.8h8v9.6h-8zM169.2 527.8h8v9.6h-8zM209.2 527.8h8v9.6h-8zM209.2 550.8h8v9.6h-8zM291.4 314.3h8v9.6h-8zM371.4 314.3h8v9.6h-8zM331.4 337.3h8v9.6h-8zM291.4 383.3h8v9.6h-8zM351.4 383.3h8v9.6h-8zM371.4 383.3h8v9.6h-8zM311.4 406.3h8v9.6h-8zM311.4 475.3h8v9.6h-8zM331.4 498.3h8v9.6h-8zM371.4 498.3h8v9.6h-8zM371.4 521.3h8v9.6h-8zM291.4 544.3h8v9.6h-8zM371.4 544.3h8v9.6h-8zM584.9 378.9h8v9.6h-8zM544.9 401.9h8v9.6h-8zM564.9 401.9h8v9.6h-8zM464.9 470.9h8v9.6h-8zM484.9 470.9h8v9.6h-8zM584.9 470.9h8v9.6h-8zM604.9 470.9h8v9.6h-8zM584.9 516.9h8v9.6h-8zM464.9 539.9h8v9.6h-8zM484.9 539.9h8v9.6h-8zM524.9 539.9h8v9.6h-8zM663.7 274.9h8v9.6h-8zM763.7 274.9h8v9.6h-8zM703.7 297.9h8v9.6h-8zM683.7 320.9h8v9.6h-8zM763.7 320.9h8v9.6h-8zM743.7 366.9h8v9.6h-8zM703.7 389.9h8v9.6h-8zM763.7 389.9h8v9.6h-8zM803.7 389.9h8v9.6h-8zM803.7 412.9h8v9.6h-8zM683.7 458.9h8v9.6h-8zM743.7 481.9h8v9.6h-8zM743.7 504.9h8v9.6h-8zM763.7 504.9h8v9.6h-8zM803.7 504.9h8v9.6h-8zM803.7 527.9h8v9.6h-8zM743.7 550.9h8v9.6h-8zM881.2 340.8h8v9.6h-8zM881.2 363.8h8v9.6h-8zM881.2 386.8h8v9.6h-8zM881.2 478.8h8v9.6h-8zM921.2 478.8h8v9.6h-8zM901.2 501.8h8v9.6h-8zM881.2 524.8h8v9.6h-8zM921.2 524.8h8v9.6h-8zM961.2 524.8h8v9.6h-8zM1025.9 326.3h8v9.6h-8zM1045.9 326.3h8v9.6h-8zM1125.9 326.3h8v9.6h-8zM1045.9 349.3h8v9.6h-8zM1065.9 349.3h8v9.6h-8zM1125.9 349.3h8v9.6h-8zM1025.9 372.3h8v9.6h-8zM1045.9 372.3h8v9.6h-8zM1045.9 395.3h8v9.6h-8zM1145.9 395.3h8v9.6h-8zM1085.9 418.3h8v9.6h-8zM1045.9 441.3h8v9.6h-8zM1105.9 441.3h8v9.6h-8zM1145.9 441.3h8v9.6h-8zM1145.9 464.3h8v9.6h-8zM1045.9 487.3h8v9.6h-8zM1105.9 487.3h8v9.6h-8zM1145.9 487.3h8v9.6h-8zM1145.9 510.3h8v9.6h-8zM1045.9 556.3h8v9.6h-8zM1065.9 556.3h8v9.6h-8zM1293.6 363.3h8v9.6h-8zM1253.6 386.3h8v9.6h-8zM1273.6 386.3h8v9.6h-8zM1253.6 455.3h8v9.6h-8zM1273.6 455.3h8v9.6h-8zM1253.6 478.3h8v9.6h-8zM1273.6 478.3h8v9.6h-8zM1253.6 501.3h8v9.6h-8zM1233.6 524.3h8v9.6h-8zM1253.6 524.3h8v9.6h-8zM1233.6 547.3h8v9.6h-8z" fill="#e6bd72" opacity=".62"/><path d="M40 306h8v9.6h-8zM149.2 343.8h8v9.6h-8zM169.2 389.8h8v9.6h-8zM109.2 481.8h8v9.6h-8zM169.2 481.8h8v9.6h-8zM109.2 550.8h8v9.6h-8zM351.4 337.3h8v9.6h-8zM311.4 521.3h8v9.6h-8zM331.4 521.3h8v9.6h-8zM584.9 355.9h8v9.6h-8zM484.9 378.9h8v9.6h-8zM464.9 493.9h8v9.6h-8zM464.9 516.9h8v9.6h-8zM524.9 516.9h8v9.6h-8zM544.9 516.9h8v9.6h-8zM604.9 516.9h8v9.6h-8zM723.7 297.9h8v9.6h-8zM763.7 297.9h8v9.6h-8zM723.7 320.9h8v9.6h-8zM663.7 343.9h8v9.6h-8zM703.7 343.9h8v9.6h-8zM743.7 343.9h8v9.6h-8zM703.7 366.9h8v9.6h-8zM723.7 366.9h8v9.6h-8zM683.7 389.9h8v9.6h-8zM723.7 412.9h8v9.6h-8zM743.7 412.9h8v9.6h-8zM723.7 458.9h8v9.6h-8zM723.7 481.9h8v9.6h-8zM663.7 527.9h8v9.6h-8zM683.7 527.9h8v9.6h-8zM663.7 550.9h8v9.6h-8zM683.7 550.9h8v9.6h-8zM783.7 550.9h8v9.6h-8zM901.2 340.8h8v9.6h-8zM901.2 363.8h8v9.6h-8zM941.2 386.8h8v9.6h-8zM881.2 409.8h8v9.6h-8zM881.2 501.8h8v9.6h-8zM961.2 501.8h8v9.6h-8zM881.2 547.8h8v9.6h-8zM1025.9 349.3h8v9.6h-8zM1105.9 372.3h8v9.6h-8zM1145.9 372.3h8v9.6h-8zM1025.9 395.3h8v9.6h-8zM1065.9 395.3h8v9.6h-8zM1025.9 418.3h8v9.6h-8zM1105.9 418.3h8v9.6h-8zM1025.9 441.3h8v9.6h-8zM1085.9 441.3h8v9.6h-8zM1025.9 487.3h8v9.6h-8zM1065.9 487.3h8v9.6h-8zM1025.9 533.3h8v9.6h-8zM1045.9 533.3h8v9.6h-8zM1085.9 533.3h8v9.6h-8zM1145.9 533.3h8v9.6h-8zM1025.9 556.3h8v9.6h-8zM1233.6 409.3h8v9.6h-8zM1233.6 455.3h8v9.6h-8zM1293.6 478.3h8v9.6h-8zM1293.6 501.3h8v9.6h-8zM1293.6 524.3h8v9.6h-8z" fill="#72d7d3" opacity=".5"/></g>
+<g fill="#04100f"><rect x="793" y="48" width="256" height="394" rx="22" opacity="0.05"/><rect x="796" y="51" width="250" height="388" rx="19" opacity="0.06"/><rect x="799" y="54" width="244" height="382" rx="16" opacity="0.08"/><rect x="801.5" y="56.5" width="239" height="377" rx="13.5" opacity="0.12"/></g>
+<g clip-path="url(#ct)"><use href="#frost"/></g>
+<rect x="803" y="52" width="236" height="374" rx="16" fill="url(#base)"/><rect x="803" y="52" width="236" height="374" rx="16" fill="url(#rib)"/><rect x="803.5" y="52.5" width="235" height="373" rx="15.5" fill="none" stroke="url(#eb)"/>
+<g fill="#04100f"><rect x="22" y="58" width="232" height="124" rx="22" opacity="0.05"/><rect x="25" y="61" width="226" height="118" rx="19" opacity="0.06"/><rect x="28" y="64" width="220" height="112" rx="16" opacity="0.08"/><rect x="30.5" y="66.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="22" y="183" width="232" height="124" rx="22" opacity="0.05"/><rect x="25" y="186" width="226" height="118" rx="19" opacity="0.06"/><rect x="28" y="189" width="220" height="112" rx="16" opacity="0.08"/><rect x="30.5" y="191.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="22" y="308" width="232" height="124" rx="22" opacity="0.05"/><rect x="25" y="311" width="226" height="118" rx="19" opacity="0.06"/><rect x="28" y="314" width="220" height="112" rx="16" opacity="0.08"/><rect x="30.5" y="316.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="283" y="58" width="232" height="124" rx="22" opacity="0.05"/><rect x="286" y="61" width="226" height="118" rx="19" opacity="0.06"/><rect x="289" y="64" width="220" height="112" rx="16" opacity="0.08"/><rect x="291.5" y="66.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="283" y="183" width="232" height="124" rx="22" opacity="0.05"/><rect x="286" y="186" width="226" height="118" rx="19" opacity="0.06"/><rect x="289" y="189" width="220" height="112" rx="16" opacity="0.08"/><rect x="291.5" y="191.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="283" y="308" width="232" height="124" rx="22" opacity="0.05"/><rect x="286" y="311" width="226" height="118" rx="19" opacity="0.06"/><rect x="289" y="314" width="220" height="112" rx="16" opacity="0.08"/><rect x="291.5" y="316.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="544" y="58" width="232" height="124" rx="22" opacity="0.05"/><rect x="547" y="61" width="226" height="118" rx="19" opacity="0.06"/><rect x="550" y="64" width="220" height="112" rx="16" opacity="0.08"/><rect x="552.5" y="66.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="544" y="183" width="232" height="249" rx="22" opacity="0.05"/><rect x="547" y="186" width="226" height="243" rx="19" opacity="0.06"/><rect x="550" y="189" width="220" height="237" rx="16" opacity="0.08"/><rect x="552.5" y="191.5" width="215" height="232" rx="13.5" opacity="0.12"/>
+<rect x="805" y="58" width="232" height="124" rx="22" opacity="0.05"/><rect x="808" y="61" width="226" height="118" rx="19" opacity="0.06"/><rect x="811" y="64" width="220" height="112" rx="16" opacity="0.08"/><rect x="813.5" y="66.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="805" y="183" width="232" height="124" rx="22" opacity="0.05"/><rect x="808" y="186" width="226" height="118" rx="19" opacity="0.06"/><rect x="811" y="189" width="220" height="112" rx="16" opacity="0.08"/><rect x="813.5" y="191.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="805" y="308" width="232" height="124" rx="22" opacity="0.05"/><rect x="808" y="311" width="226" height="118" rx="19" opacity="0.06"/><rect x="811" y="314" width="220" height="112" rx="16" opacity="0.08"/><rect x="813.5" y="316.5" width="215" height="107" rx="13.5" opacity="0.12"/>
+<rect x="1066" y="58" width="232" height="249" rx="22" opacity="0.05"/><rect x="1069" y="61" width="226" height="243" rx="19" opacity="0.06"/><rect x="1072" y="64" width="220" height="237" rx="16" opacity="0.08"/><rect x="1074.5" y="66.5" width="215" height="232" rx="13.5" opacity="0.12"/>
+<rect x="1066" y="318" width="232" height="114" rx="22" opacity="0.05"/><rect x="1069" y="321" width="226" height="108" rx="19" opacity="0.06"/><rect x="1072" y="324" width="220" height="102" rx="16" opacity="0.08"/><rect x="1074.5" y="326.5" width="215" height="97" rx="13.5" opacity="0.12"/>
+<rect x="22" y="464" width="632" height="128" rx="22" opacity="0.05"/><rect x="25" y="467" width="626" height="122" rx="19" opacity="0.06"/><rect x="28" y="470" width="620" height="116" rx="16" opacity="0.08"/><rect x="30.5" y="472.5" width="615" height="111" rx="13.5" opacity="0.12"/>
+<rect x="666" y="464" width="632" height="128" rx="22" opacity="0.05"/><rect x="669" y="467" width="626" height="122" rx="19" opacity="0.06"/><rect x="672" y="470" width="620" height="116" rx="16" opacity="0.08"/><rect x="674.5" y="472.5" width="615" height="111" rx="13.5" opacity="0.12"/></g>
+<g clip-path="url(#c)"><use href="#frost"/></g>
+<rect x="32" y="62" width="212" height="104" rx="12" fill="url(#out)"/><rect x="32.5" y="62.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#eo)"/>
+<rect x="32" y="187" width="212" height="104" rx="12" fill="url(#out)"/><rect x="32.5" y="187.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#eo)"/>
+<rect x="32" y="312" width="212" height="104" rx="12" fill="url(#out)"/><rect x="32.5" y="312.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#eo)"/>
+<rect x="293" y="62" width="212" height="104" rx="12" fill="url(#own)"/><rect x="293.5" y="62.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#e)"/>
+<rect x="293" y="187" width="212" height="104" rx="12" fill="url(#own)"/><rect x="293.5" y="187.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#e)"/>
+<rect x="293" y="312" width="212" height="104" rx="12" fill="url(#own)"/><rect x="293.5" y="312.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#e)"/>
+<rect x="554" y="62" width="212" height="104" rx="12" fill="url(#store)"/><rect x="554.5" y="62.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#es)"/>
+<rect x="554" y="187" width="212" height="229" rx="12" fill="url(#store)"/><rect x="554.5" y="187.5" width="211" height="228" rx="11.5" fill="none" stroke="url(#es)"/>
+<rect x="815" y="62" width="212" height="104" rx="12" fill="url(#own)"/><rect x="815.5" y="62.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#e)"/>
+<rect x="815" y="187" width="212" height="104" rx="12" fill="url(#own)"/><rect x="815.5" y="187.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#e)"/>
+<rect x="815" y="312" width="212" height="104" rx="12" fill="url(#own)"/><rect x="815.5" y="312.5" width="211" height="103" rx="11.5" fill="none" stroke="url(#e)"/>
+<rect x="1076" y="62" width="212" height="229" rx="12" fill="url(#base)"/><rect x="1076" y="62" width="212" height="229" rx="12" fill="url(#rib)"/><rect x="1076.5" y="62.5" width="211" height="228" rx="11.5" fill="none" stroke="url(#eb)"/>
+<rect x="1076" y="322" width="212" height="94" rx="12" fill="url(#own)"/><rect x="1076.5" y="322.5" width="211" height="93" rx="11.5" fill="none" stroke="url(#e)"/>
+<rect x="32" y="468" width="612" height="108" rx="12" fill="url(#note)"/><rect x="32.5" y="468.5" width="611" height="107" rx="11.5" fill="none" stroke="url(#eo)"/>
+<rect x="676" y="468" width="612" height="108" rx="12" fill="url(#note)"/><rect x="676.5" y="468.5" width="611" height="107" rx="11.5" fill="none" stroke="url(#eo)"/>
+<path d="M248 114 L289 114" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M509 114 L550 114" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M770 114 L799 114" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M248 239 L289 239" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M509 239 L550 239" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M770 239 L799 239" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M248 364 L289 364" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M509 364 L550 364" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M770 364 L799 364" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1043 176 L1072 176" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1182 295 L1182 318" fill="none" stroke="#e3ece8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1066 306 L1300 306" fill="none" stroke="#72d7d3" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M440.098 439 L473.098 439" fill="none" stroke="#72d7d3" stroke-width="2" stroke-dasharray="7 6"/>
+<rect x="32" y="431" width="20" height="15" rx="4" fill="url(#store)"/><rect x="32.5" y="431.5" width="19" height="14" rx="3.5" fill="none" stroke="url(#es)"/>
+<rect x="150.6" y="431" width="20" height="15" rx="4" fill="url(#base)"/><rect x="150.6" y="431" width="20" height="15" rx="4" fill="url(#rib)"/><rect x="151.1" y="431.5" width="19" height="14" rx="3.5" fill="none" stroke="url(#eb)"/>
+<rect x="475" y="68" width="24" height="24" rx="7" fill="#e6bd72"/>
+<rect x="997" y="318" width="24" height="24" rx="7" fill="#e6bd72"/>
+<rect x="48" y="487" width="24" height="24" rx="7" fill="#e6bd72"/>
+<rect x="692" y="487" width="24" height="24" rx="7" fill="#e6bd72"/>
+<text x="32" y="42" font-size="16" fill="#e3ece8">Sources</text>
+<text x="293" y="42" font-size="16" fill="#e3ece8">Intake</text>
+<text x="554" y="42" font-size="16" fill="#e3ece8">Storage</text>
+<text x="815" y="42" font-size="16" fill="#e3ece8">Hub pages (Next.js)</text>
+<text x="1076" y="42" font-size="16" fill="#e3ece8">Front door</text>
+<text x="48" y="88" font-size="18" font-weight="600">Scorecard database</text>
+<text x="48" y="111" font-size="15.5" fill="#e3ece8">Stays the source</text>
+<text x="48" y="132" font-size="15.5" fill="#e3ece8">of the figures</text>
+<text x="48" y="213" font-size="18" font-weight="600">AppFolio</text>
+<text x="48" y="236" font-size="15.5" fill="#e3ece8">Reports API</text>
+<text x="48" y="338" font-size="18" font-weight="600">Automations</text>
+<text x="48" y="361" font-size="15.5" fill="#e3ece8">n8n and other</text>
+<text x="48" y="382" font-size="15.5" fill="#e3ece8">scheduled jobs</text>
+<text x="309" y="88" font-size="18" font-weight="600">Exporter</text>
+<text x="309" y="111" font-size="15.5" fill="#e3ece8">Cloudflare Worker</text>
+<text x="309" y="132" font-size="15.5" fill="#e3ece8">Read-only, one</text>
+<text x="309" y="153" font-size="15.5" fill="#e3ece8">copy a day</text>
+<text x="487" y="85.76" font-size="16" font-weight="600" fill="#17211f" text-anchor="middle">1</text>
+<text x="309" y="213" font-size="18" font-weight="600">Connector</text>
+<text x="309" y="236" font-size="15.5" fill="#e3ece8">Pulls figures</text>
+<text x="309" y="257" font-size="15.5" fill="#e3ece8">every hour</text>
+<text x="309" y="338" font-size="18" font-weight="600">Run reports</text>
+<text x="309" y="361" font-size="15.5" fill="#e3ece8">Each job says it ran;</text>
+<text x="309" y="382" font-size="15.5" fill="#e3ece8">late ones raise alerts</text>
+<text x="570" y="88" font-size="18" font-weight="600">R2 storage</text>
+<text x="570" y="111" font-size="15.5" fill="#e3ece8">Scorecard copies,</text>
+<text x="570" y="132" font-size="15.5" fill="#e3ece8">latest and past</text>
+<text x="570" y="213" font-size="18" font-weight="600">D1 database</text>
+<text x="570" y="236" font-size="15.5" fill="#e3ece8">Figures, guides,</text>
+<text x="570" y="257" font-size="15.5" fill="#e3ece8">people and access</text>
+<text x="570" y="299" font-size="15.5" fill="#e3ece8">Run status of</text>
+<text x="570" y="320" font-size="15.5" fill="#e3ece8">every automation</text>
+<text x="831" y="88" font-size="18" font-weight="600">Executive pages</text>
+<text x="831" y="111" font-size="15.5" fill="#e3ece8">Closed-month figures</text>
+<text x="831" y="132" font-size="15.5" fill="#e3ece8">and data to fix</text>
+<text x="831" y="213" font-size="18" font-weight="600">System status</text>
+<text x="831" y="236" font-size="15.5" fill="#e3ece8">What ran, what is</text>
+<text x="831" y="257" font-size="15.5" fill="#e3ece8">late or failing</text>
+<text x="831" y="338" font-size="18" font-weight="600">Assistant</text>
+<text x="831" y="361" font-size="15.5" fill="#e3ece8">Answers with links</text>
+<text x="831" y="382" font-size="15.5" fill="#e3ece8">to its sources</text>
+<text x="1009" y="335.76" font-size="16" font-weight="600" fill="#17211f" text-anchor="middle">2</text>
+<text x="1092" y="88" font-size="18" font-weight="600">Router</text>
+<text x="1092" y="111" font-size="15.5" fill="#e3ece8">One address</text>
+<text x="1092" y="153" font-size="15.5" fill="#e3ece8">Checks the sign-in</text>
+<text x="1092" y="195" font-size="15.5" fill="#e3ece8">Opens only the apps</text>
+<text x="1092" y="216" font-size="15.5" fill="#e3ece8">each person may use</text>
+<text x="1092" y="348" font-size="18" font-weight="600">Staff</text>
+<text x="1092" y="371" font-size="15.5" fill="#e3ece8">One sign-in for</text>
+<text x="1092" y="392" font-size="15.5" fill="#e3ece8">every tool</text>
+<text x="62" y="444" font-size="15" fill="#e3ece8">Storage</text>
+<text x="180.6" y="444" font-size="15" fill="#e3ece8">Shared base, led by a teammate</text>
+<text x="483.1" y="444" font-size="15" fill="#e3ece8">Crossing this line needs a sign-in through Cloudflare Access</text>
+<text x="60" y="504.76" font-size="16" font-weight="600" fill="#17211f" text-anchor="middle">1</text>
+<text x="86" y="506" font-size="19" font-weight="600">The hub reads a copy of the scorecard</text>
+<text x="86" y="532" font-size="16" fill="#e3ece8">The exporter has no write statement, and a test fails</text>
+<text x="86" y="554" font-size="16" fill="#e3ece8">if anyone adds one. The source stays untouched.</text>
+<text x="704" y="504.76" font-size="16" font-weight="600" fill="#17211f" text-anchor="middle">2</text>
+<text x="730" y="506" font-size="19" font-weight="600">The assistant sees what the asker sees</text>
+<text x="730" y="532" font-size="16" fill="#e3ece8">Its tools are read-only and run as the signed-in person,</text>
+<text x="730" y="554" font-size="16" fill="#e3ece8">so asking is never a way around the access rules.</text>
+</svg>

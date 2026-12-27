@@ -13,9 +13,11 @@ const BAR = 54; // the step bar at the foot of the stage
 // and shift how far down from the middle it sits, as a share of the screen.
 export function boardView({ width, height, top, words }) {
   const room = Math.max(120, height - top - 8 - 24 - words - 12 - BAR);
-  // almost the full width; on a short screen no wider than the pictures' shape, but never too narrow for the words
-  const wide = Math.min(width - (width <= 600 ? 16 : 40), 1800, Math.max(room * 2.4, 680));
-  const tall = Math.min(room, wide * (width <= 600 ? 1.6 : .5)); // phone pictures are upright, the others are not
+  // the upright drawings are for these screens; the same test as the <source> in index.html
+  const upright = width <= 600 || (width <= 900 && height >= width);
+  // almost the full width; on a short screen not much wider than the drawings' shape, but never too narrow for the words
+  const wide = Math.min(width - (width <= 600 ? 16 : 40), 1800, Math.max(room * 2.4, 1000));
+  const tall = Math.min(room, wide * (upright ? 1.36 : .47)); // drawings are 3 by 4 upright and 11 by 5 otherwise, plus the edge of the board
   const y = top + 8 + (room - tall) / 2;
   const scale = Math.min(4 / wide, 2.7 / tall); // the room is 3 high
   return {

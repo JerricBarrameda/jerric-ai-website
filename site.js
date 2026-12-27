@@ -74,7 +74,7 @@ function copyButton(label, text) {
 
 function copyEmail() {
   if (!navigator.clipboard) return;
-  for (const link of document.querySelectorAll('footer a[href^="mailto:"], .close .actions a[href^="mailto:"]')) {
+  for (const link of document.querySelectorAll('footer a[href^="mailto:"], .close .actions .text[href^="mailto:"]')) {
     link.after(copyButton('Copy email', link.getAttribute('href').slice('mailto:'.length)));
   }
 }

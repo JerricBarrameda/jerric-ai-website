@@ -17,7 +17,7 @@ const board = story.querySelector('.board');
 const slides = [...board.querySelectorAll('.slide')];
 const figures = slides.map(slide => slide.querySelector('figure'));
 const says = slides.map(slide => slide.querySelector('.say'));
-const shots = slides.map(slide => slide.querySelector('img'));
+const drawings = slides.map(slide => slide.querySelector('img'));
 const header = document.querySelector('.top');
 const captions = [...story.querySelectorAll('.caption')];
 const steps = [...story.querySelectorAll('.scene-steps li')];
@@ -68,6 +68,7 @@ for (const type of ['wheel', 'touchmove', 'keydown', 'pointerdown']) {
 const allowed = () => !lost && wants3D({
   reducedMotion: reduced.matches,
   webgl: 'WebGL2RenderingContext' in window,
+  width: root.clientWidth,
   height: probe.offsetHeight,
 });
 const scrolled = () => SHOT ?? clamp(-story.getBoundingClientRect().top / stage.clientHeight, 0, TOTAL);
@@ -194,8 +195,8 @@ function slideTo(pos) {
 }
 
 // The browser's own lazy loading does not see pictures waiting off the side of the board, so ask for them by name.
-function loadShots(count) {
-  for (const img of shots.slice(0, count)) if (img.loading === 'lazy') img.loading = 'eager';
+function loadDrawings(count) {
+  for (const img of drawings.slice(0, count)) if (img.loading === 'lazy') img.loading = 'eager';
 }
 
 // Draw the current moment. Behind the full-size board nothing moves but the clock hands, so once a second is plenty,
@@ -241,7 +242,7 @@ function paint(now, force) {
   board.style.pointerEvents = settled ? 'auto' : 'none';
   // not inert while invisible: that would hide the project headings from screen readers
   slideTo(state.slide);
-  if (state.cam > 1.5) loadShots(Math.ceil(state.slide) + 3);
+  if (state.cam > 1.5) loadDrawings(Math.ceil(state.slide) + 3);
 }
 
 function draw(now) {
@@ -407,7 +408,7 @@ async function check() {
     if (!allowed()) return;
     enter();
     arrive();
-    (window.requestIdleCallback ?? setTimeout)(() => loadShots(2));
+    (window.requestIdleCallback ?? setTimeout)(() => loadDrawings(2));
     return;
   }
   enter();

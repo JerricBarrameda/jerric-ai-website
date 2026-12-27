@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480" role="img" aria-labelledby="t d" fill="#f6f9f7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">MCP server for company content</title>
+<desc id="d">Client teams and staff ask questions in Claude. Each connects through an OAuth 2.1 sign-in with a single access code. On every call the MCP server, a Cloudflare Worker, checks that access is still active, applies a rate limit and writes an audit row. Client tools find and open only that client’s templates, guides and videos. Staff tools manage content and are listed only for staff. The catalogue, search text and audit log are in D1 and the files are in R2. Text from stored content is labelled as data, not instructions, before it goes back to Claude. Decision 1: identity comes from the sign-in, never the prompt, so no client tool accepts a client ID. Decision 2: access is checked on every call, so a revoked client is refused even while the token is still valid.</desc>
+<defs>
+<linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="480"><stop offset="0" stop-color="#123230"/><stop offset="0.34" stop-color="#1f4d49"/><stop offset="0.62" stop-color="#3d635a"/><stop offset="0.74" stop-color="#52634f"/><stop offset="0.86" stop-color="#1c3b39"/><stop offset="1" stop-color="#122b2a"/></linearGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5a55"/><stop offset="1" stop-color="#17393a"/></linearGradient>
+<linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17403e"/><stop offset="1" stop-color="#0f2a2a"/></linearGradient>
+<linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0.3" stop-color="#17403e" stop-opacity="0"/><stop offset="0.62" stop-color="#17403e" stop-opacity="0.62"/><stop offset="1" stop-color="#0f2a2a" stop-opacity="0.8"/></linearGradient>
+<radialGradient id="gg"><stop offset="0" stop-color="#7d9180" stop-opacity="0.42"/><stop offset="0.4" stop-color="#7d9180" stop-opacity="0.25"/><stop offset="0.75" stop-color="#7d9180" stop-opacity="0.06"/><stop offset="1" stop-color="#7d9180" stop-opacity="0"/></radialGradient>
+<radialGradient id="ga"><stop offset="0" stop-color="#e6bd72" stop-opacity="0.5"/><stop offset="0.25" stop-color="#e6bd72" stop-opacity="0.39"/><stop offset="0.5" stop-color="#e6bd72" stop-opacity="0.18"/><stop offset="0.75" stop-color="#e6bd72" stop-opacity="0.05"/><stop offset="1" stop-color="#e6bd72" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop offset="0" stop-color="#72d7d3" stop-opacity="0.46"/><stop offset="0.25" stop-color="#72d7d3" stop-opacity="0.36"/><stop offset="0.5" stop-color="#72d7d3" stop-opacity="0.17"/><stop offset="0.75" stop-color="#72d7d3" stop-opacity="0.05"/><stop offset="1" stop-color="#72d7d3" stop-opacity="0"/></radialGradient>
+<linearGradient id="own" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbf7" stop-opacity="0.24"/><stop offset="0.5" stop-color="#cfeae5" stop-opacity="0.11"/><stop offset="1" stop-color="#cfeae5" stop-opacity="0.15"/></linearGradient>
+<linearGradient id="out" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbf7" stop-opacity="0.13"/><stop offset="1" stop-color="#cfeae5" stop-opacity="0.06"/></linearGradient>
+<linearGradient id="note" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ee" stop-opacity="0.12"/><stop offset="1" stop-color="#0c2222" stop-opacity="0.16"/></linearGradient>
+<linearGradient id="store" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a9f9b" stop-opacity="0.5"/><stop offset="0.55" stop-color="#23807d" stop-opacity="0.5"/><stop offset="1" stop-color="#23807d" stop-opacity="0.56"/></linearGradient>
+<linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#666b6b" stop-opacity="0.88"/><stop offset="1" stop-color="#545a5a" stop-opacity="0.9"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="0.4" stop-color="#fff" stop-opacity="0.3"/><stop offset="0.75" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="eo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.46"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.14"/><stop offset="1" stop-color="#fff" stop-opacity="0.24"/></linearGradient>
+<linearGradient id="es" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9fffb" stop-opacity="0.95"/><stop offset="0.45" stop-color="#72d7d3" stop-opacity="0.5"/><stop offset="1" stop-color="#72d7d3" stop-opacity="0.75"/></linearGradient>
+<linearGradient id="eb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="0.5" stop-color="#c9cdcc" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0.4"/></linearGradient>
+<pattern id="rib" width="6" height="8" patternUnits="userSpaceOnUse"><rect width="2" height="8" fill="#101818" opacity=".2"/></pattern>
+<clipPath id="c"><rect x="12" y="10" width="162" height="44" rx="9"/><rect x="186" y="10" width="162" height="44" rx="9"/><rect x="12" y="80.5" width="336" height="44" rx="9"/><rect x="12" y="161" width="336" height="44" rx="9"/><rect x="12" y="231.5" width="336" height="44" rx="9"/><rect x="12" y="302" width="162" height="44" rx="9"/><rect x="186" y="302" width="162" height="44" rx="9"/><rect x="12" y="354" width="336" height="119" rx="9"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#e3ece8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M9 1L1 5L9 9" fill="none" stroke="#e3ece8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="frost"><rect width="360" height="480" fill="url(#sky)"/><rect width="360" height="480" fill="url(#sb)"/><ellipse cx="107.5" cy="336" rx="34.4" ry="172.8" fill="url(#gg)"/><ellipse cx="244.8" cy="336" rx="39.5" ry="172.8" fill="url(#gg)"/><circle cx="161.8" cy="316" r="32.9" fill="url(#ga)"/><circle cx="149.4" cy="330.3" r="38.4" fill="url(#ga)"/><circle cx="161.8" cy="330.3" r="28.3" fill="url(#ga)"/><circle cx="304.2" cy="221.3" r="42.2" fill="url(#ga)"/><circle cx="329" cy="221.3" r="31.3" fill="url(#ga)"/><circle cx="329" cy="306.9" r="33.5" fill="url(#ga)"/><circle cx="329" cy="321.1" r="26.1" fill="url(#ga)"/><circle cx="329" cy="363.9" r="27.8" fill="url(#ga)"/><circle cx="329" cy="378.2" r="27.9" fill="url(#ga)"/><circle cx="329" cy="392.4" r="28.8" fill="url(#ga)"/><rect width="360" height="480" fill="#123230" opacity=".42"/></g>
+</defs>
+<rect width="360" height="480" fill="url(#sky)"/>
+<g><path d="M5 117.9h58V480h-58zM72 128.5h93.3V480h-93.3zM168.1 134.9h95.3V480h-95.3zM273.1 235.7h63.3V480h-63.3zM340.5 109.8h14.5V480h-14.5z" fill="url(#far)"/><path d="M5 188.8h95.4V480h-95.4zM114.6 290.6h118V480h-118zM257.1 210.2h87.3V480h-87.3z" fill="url(#near)"/><path d="M49.6 197.5h5v6h-5zM62 197.5h5v6h-5zM74.4 197.5h5v6h-5zM37.2 211.7h5v6h-5zM62 211.7h5v6h-5zM74.4 211.7h5v6h-5zM86.8 211.7h5v6h-5zM37.2 226h5v6h-5zM49.6 226h5v6h-5zM12.4 240.2h5v6h-5zM62 240.2h5v6h-5zM86.8 240.2h5v6h-5zM49.6 254.5h5v6h-5zM62 254.5h5v6h-5zM12.4 268.8h5v6h-5zM12.4 283h5v6h-5zM49.6 283h5v6h-5zM74.4 283h5v6h-5zM37.2 311.5h5v6h-5zM12.4 325.8h5v6h-5zM86.8 325.8h5v6h-5zM24.8 340.1h5v6h-5zM86.8 340.1h5v6h-5zM49.6 354.3h5v6h-5zM37.2 368.6h5v6h-5zM49.6 368.6h5v6h-5zM37.2 382.8h5v6h-5zM49.6 382.8h5v6h-5zM62 397.1h5v6h-5zM62 411.4h5v6h-5zM37.2 425.6h5v6h-5zM62 425.6h5v6h-5zM74.4 439.9h5v6h-5zM208.9 299.3h5v6h-5zM122.1 313.5h5v6h-5zM159.3 313.5h5v6h-5zM171.7 313.5h5v6h-5zM122.1 327.8h5v6h-5zM146.9 327.8h5v6h-5zM159.3 327.8h5v6h-5zM184.1 327.8h5v6h-5zM208.9 327.8h5v6h-5zM122.1 342.1h5v6h-5zM146.9 356.3h5v6h-5zM208.9 370.6h5v6h-5zM184.1 384.8h5v6h-5zM208.9 384.8h5v6h-5zM146.9 399.1h5v6h-5zM159.3 399.1h5v6h-5zM122.1 413.4h5v6h-5zM146.9 413.4h5v6h-5zM159.3 413.4h5v6h-5zM184.1 413.4h5v6h-5zM196.5 413.4h5v6h-5zM122.1 427.6h5v6h-5zM184.1 427.6h5v6h-5zM208.9 427.6h5v6h-5zM134.5 441.9h5v6h-5zM146.9 441.9h5v6h-5zM171.7 441.9h5v6h-5zM221.3 441.9h5v6h-5zM289.3 218.8h5v6h-5zM301.7 218.8h5v6h-5zM326.5 218.8h5v6h-5zM326.5 233.1h5v6h-5zM264.5 247.4h5v6h-5zM276.9 247.4h5v6h-5zM301.7 247.4h5v6h-5zM289.3 275.9h5v6h-5zM326.5 275.9h5v6h-5zM289.3 290.1h5v6h-5zM326.5 304.4h5v6h-5zM326.5 318.7h5v6h-5zM289.3 332.9h5v6h-5zM326.5 361.4h5v6h-5zM326.5 375.7h5v6h-5zM264.5 390h5v6h-5zM289.3 390h5v6h-5zM326.5 390h5v6h-5zM301.7 404.2h5v6h-5zM264.5 432.7h5v6h-5zM276.9 432.7h5v6h-5zM289.3 432.7h5v6h-5zM301.7 432.7h5v6h-5z" fill="#e6bd72" opacity=".62"/><path d="M86.8 197.5h5v6h-5zM24.8 211.7h5v6h-5zM24.8 268.8h5v6h-5zM49.6 268.8h5v6h-5zM12.4 297.3h5v6h-5zM49.6 311.5h5v6h-5zM62 311.5h5v6h-5zM37.2 325.8h5v6h-5zM62 325.8h5v6h-5zM12.4 340.1h5v6h-5zM24.8 354.3h5v6h-5zM86.8 354.3h5v6h-5zM24.8 368.6h5v6h-5zM62 368.6h5v6h-5zM24.8 382.8h5v6h-5zM74.4 382.8h5v6h-5zM86.8 382.8h5v6h-5zM12.4 397.1h5v6h-5zM37.2 397.1h5v6h-5zM37.2 411.4h5v6h-5zM12.4 439.9h5v6h-5zM159.3 299.3h5v6h-5zM146.9 313.5h5v6h-5zM208.9 313.5h5v6h-5zM146.9 342.1h5v6h-5zM171.7 356.3h5v6h-5zM208.9 356.3h5v6h-5zM146.9 370.6h5v6h-5zM159.3 384.8h5v6h-5zM171.7 427.6h5v6h-5zM196.5 441.9h5v6h-5zM326.5 247.4h5v6h-5zM264.5 261.6h5v6h-5zM289.3 261.6h5v6h-5zM326.5 261.6h5v6h-5zM301.7 275.9h5v6h-5zM276.9 318.7h5v6h-5zM301.7 318.7h5v6h-5zM314.1 332.9h5v6h-5zM301.7 361.4h5v6h-5zM264.5 375.7h5v6h-5zM314.1 375.7h5v6h-5zM276.9 390h5v6h-5zM301.7 390h5v6h-5zM264.5 404.2h5v6h-5zM276.9 404.2h5v6h-5zM289.3 404.2h5v6h-5zM314.1 404.2h5v6h-5zM326.5 404.2h5v6h-5zM264.5 418.5h5v6h-5zM276.9 418.5h5v6h-5zM314.1 418.5h5v6h-5z" fill="#72d7d3" opacity=".5"/></g>
+<g fill="#04100f"><rect x="7" y="8" width="172" height="54" rx="14" opacity="0.07"/><rect x="9" y="10" width="168" height="50" rx="12" opacity="0.1"/><rect x="11" y="12" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="181" y="8" width="172" height="54" rx="14" opacity="0.07"/><rect x="183" y="10" width="168" height="50" rx="12" opacity="0.1"/><rect x="185" y="12" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="78.5" width="346" height="54" rx="14" opacity="0.07"/><rect x="9" y="80.5" width="342" height="50" rx="12" opacity="0.1"/><rect x="11" y="82.5" width="338" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="159" width="346" height="54" rx="14" opacity="0.07"/><rect x="9" y="161" width="342" height="50" rx="12" opacity="0.1"/><rect x="11" y="163" width="338" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="229.5" width="346" height="54" rx="14" opacity="0.07"/><rect x="9" y="231.5" width="342" height="50" rx="12" opacity="0.1"/><rect x="11" y="233.5" width="338" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="300" width="172" height="54" rx="14" opacity="0.07"/><rect x="9" y="302" width="168" height="50" rx="12" opacity="0.1"/><rect x="11" y="304" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="181" y="300" width="172" height="54" rx="14" opacity="0.07"/><rect x="183" y="302" width="168" height="50" rx="12" opacity="0.1"/><rect x="185" y="304" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="352" width="346" height="129" rx="14" opacity="0.07"/><rect x="9" y="354" width="342" height="125" rx="12" opacity="0.1"/><rect x="11" y="356" width="338" height="121" rx="10" opacity="0.14"/></g>
+<g clip-path="url(#c)"><use href="#frost"/></g>
+<rect x="12" y="10" width="162" height="44" rx="9" fill="url(#out)"/><rect x="12.5" y="10.5" width="161" height="43" rx="8.5" fill="none" stroke="url(#eo)"/>
+<rect x="186" y="10" width="162" height="44" rx="9" fill="url(#out)"/><rect x="186.5" y="10.5" width="161" height="43" rx="8.5" fill="none" stroke="url(#eo)"/>
+<rect x="12" y="80.5" width="336" height="44" rx="9" fill="url(#own)"/><rect x="12.5" y="81" width="335" height="43" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="12" y="161" width="336" height="44" rx="9" fill="url(#own)"/><rect x="12.5" y="161.5" width="335" height="43" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="12" y="231.5" width="336" height="44" rx="9" fill="url(#own)"/><rect x="12.5" y="232" width="335" height="43" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="12" y="302" width="162" height="44" rx="9" fill="url(#store)"/><rect x="12.5" y="302.5" width="161" height="43" rx="8.5" fill="none" stroke="url(#es)"/>
+<rect x="186" y="302" width="162" height="44" rx="9" fill="url(#store)"/><rect x="186.5" y="302.5" width="161" height="43" rx="8.5" fill="none" stroke="url(#es)"/>
+<rect x="12" y="354" width="336" height="119" rx="9" fill="url(#note)"/><rect x="12.5" y="354.5" width="335" height="118" rx="8.5" fill="none" stroke="url(#eo)"/>
+<path d="M90 56 L90 78.5" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M270 56 L270 78.5" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M120 126.5 L120 159" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M180 207 L180 229.5" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M90 277.5 L90 300" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M270 277.5 L270 300" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M12 142.75 L348 142.75" fill="none" stroke="#72d7d3" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="192.2" y="133.8" width="95.6" height="18" rx="9" fill="#123230" stroke="#72d7d3"/>
+<rect x="324" y="86.5" width="18" height="18" rx="5" fill="#e6bd72"/>
+<rect x="324" y="167" width="18" height="18" rx="5" fill="#e6bd72"/>
+<rect x="20" y="363" width="18" height="18" rx="5" fill="#e6bd72"/>
+<rect x="20" y="420" width="18" height="18" rx="5" fill="#e6bd72"/>
+<text x="22" y="29.04" font-size="14" font-weight="600">Client teams</text>
+<text x="22" y="45.04" font-size="12.6" fill="#e3ece8">Ask in Claude</text>
+<text x="196" y="29.04" font-size="14" font-weight="600">Staff</text>
+<text x="196" y="45.04" font-size="12.6" fill="#e3ece8">Manage content</text>
+<text x="22" y="99.54" font-size="14" font-weight="600">OAuth 2.1 sign-in</text>
+<text x="22" y="115.54" font-size="12.6" fill="#e3ece8">Single access code, one-hour token</text>
+<text x="333" y="99.82" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">1</text>
+<text x="240" y="147.15" font-size="12.6" fill="#a8ebe7" text-anchor="middle">Token needed</text>
+<text x="22" y="180.04" font-size="14" font-weight="600">Access check</text>
+<text x="22" y="196.04" font-size="12.6" fill="#e3ece8">Worker: active, within limits, logged</text>
+<text x="333" y="180.32" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">2</text>
+<text x="22" y="250.54" font-size="14" font-weight="600">MCP tools</text>
+<text x="22" y="266.54" font-size="12.6" fill="#e3ece8">Clients open their own files; staff manage</text>
+<text x="22" y="321.04" font-size="14" font-weight="600">D1 database</text>
+<text x="22" y="337.04" font-size="12.6" fill="#e3ece8">Catalogue, log</text>
+<text x="196" y="321.04" font-size="14" font-weight="600">R2 storage</text>
+<text x="196" y="337.04" font-size="12.6" fill="#e3ece8">Files</text>
+<text x="29" y="376.32" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">1</text>
+<text x="46" y="376.5" font-size="13.4" font-weight="600">Identity comes from the sign-in</text>
+<text x="46" y="392.5" font-size="12.6" fill="#e3ece8">No client tool takes a client ID, so a</text>
+<text x="46" y="408.5" font-size="12.6" fill="#e3ece8">prompt cannot ask for others’ files.</text>
+<text x="29" y="433.32" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">2</text>
+<text x="46" y="433.5" font-size="13.4" font-weight="600">Access is checked on every call</text>
+<text x="46" y="449.5" font-size="12.6" fill="#e3ece8">Revoked access is refused at once, even</text>
+<text x="46" y="465.5" font-size="12.6" fill="#e3ece8">while the token is still valid.</text>
+</svg>

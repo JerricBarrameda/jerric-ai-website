@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jerric AI | Systems for property and real estate teams</title>
-<meta name="description" content="Dashboards, portals and automations for property managers and real estate teams, so your data sits in one place.">
+<title>Jerric Barrameda | Systems architect and software engineer</title>
+<meta name="description" content="Jerric Barrameda designs and ships internal platforms on Cloudflare: dashboards, an MCP server, and the sign-in, audit and data-sync layers behind them.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Jerric AI | Systems for property and real estate teams">
-<meta property="og:description" content="Dashboards, portals and automations for property managers and real estate teams, so your data sits in one place.">
+<meta property="og:title" content="Jerric Barrameda | Systems architect and software engineer">
+<meta property="og:description" content="Jerric Barrameda designs and ships internal platforms on Cloudflare: dashboards, an MCP server, and the sign-in, audit and data-sync layers behind them.">
 <meta property="og:url" content="https://www.jerricbarrameda.site/">
 <meta property="og:image" content="https://www.jerricbarrameda.site/assets/scene-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -25,10 +25,10 @@
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top wrap">
-<a class="logo" href="/"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric AI</span></a>
+<a class="logo" href="/"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric Barrameda</span></a>
 <button class="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
-<nav id="site-nav"><a href="/#work">Work</a><a href="/services.html">Services</a><a href="/blog.html">Blog</a></nav>
-<a class="btn" href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer">Book a call</a>
+<nav id="site-nav"><a href="/#work">Work</a><a href="/services.html">Experience</a><a href="/blog.html">Blog</a><a href="/assets/jerric-barrameda-resume.pdf">Résumé</a></nav>
+<a class="btn" href="mailto:connect@jerricbarrameda.site">Email me</a>
 </header>
 <main id="main" tabindex="-1">
 <section class="story">
@@ -36,105 +36,95 @@
 <canvas aria-hidden="true"></canvas>
 <div class="caption" data-scene="1">
 <span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span>
-<h1>Your property data, in one place</h1>
-<p>I build dashboards, portals and automations for property managers and real estate teams, so nobody spends the morning collecting spreadsheets and chasing updates</p>
-<p class="actions"><a class="btn" href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer">Book a call</a><a class="text" href="#work">See the work</a></p>
+<h1>Systems architect and software engineer</h1>
+<p>I design and ship internal platforms on Cloudflare: dashboards, an MCP server, and the sign-in, audit and data-sync layers behind them</p>
+<p class="actions"><a class="btn" href="mailto:connect@jerricbarrameda.site">Email me</a><a class="text" href="#work">See the work</a><a class="text" href="/assets/jerric-barrameda-resume.pdf">Résumé</a></p>
 <img class="still" src="/assets/scene-1.jpg" width="1600" height="900" loading="lazy" alt="A city block at dusk seen from above, with one building marked by three unit-status squares on its roof">
 </div>
 <div class="caption" data-scene="2">
 <span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span>
-<h2>I build the systems behind it</h2>
-<p>Dashboards, portals and automations</p>
+<h2>I work from data model to deployment</h2>
+<p>In TypeScript and SQL, with AI agents connected to business systems</p>
 <img class="still" src="/assets/scene-2.jpg" width="1600" height="900" loading="lazy" alt="The marked building from the street, with a lit office behind a wide third-floor window">
 </div>
 <div class="caption" data-scene="3">
 <span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span>
-<h2>This goes on your wall</h2>
+<h2>Five systems, drawn out</h2>
 <img class="still" src="/assets/scene-3.jpg" width="1600" height="900" loading="lazy" alt="Inside the office: a whiteboard with a dashboard sketched on it, beside a desk and a monitor">
 </div>
 <div class="board" id="work">
-<article class="slide" data-id="performance">
+<article class="slide" data-id="platform">
 <div class="say">
-<h3>Property performance</h3>
-<p class="count">1 of 7</p>
-<p class="shows">Each row is a property, with its figures for the month to date</p>
-<p class="problem">The old reports were hard to read and often would not load</p>
-<p class="does">One table of units, income, operating expense and NOI, with CSV export</p>
+<h3>Property data platform</h3>
+<p class="count">1 of 5</p>
+<p class="problem">Property figures sat inside AppFolio, behind a rate-limited reports API</p>
+<div class="how">
+<p class="what">Scheduled jobs copy the reports into a database, and the dashboards read from the copy</p>
+<p class="stack"><span class="sr">Stack: </span>Cloudflare Workers, D1, Queues, Cron Triggers, Cloudflare Access, TypeScript, AppFolio API</p>
 </div>
-<figure class="shot"><picture><source media="(max-width: 600px)" srcset="/assets/shots/property-phone.webp" width="1050" height="1635"><img src="/assets/shots/property.webp" width="2400" height="1143" loading="lazy" decoding="async" alt="Property table with an Export CSV button: total units, income, operating expense and net operating income for each property"></picture><figcaption>Sample data</figcaption></figure>
-</article>
-<article class="slide" data-id="work-orders">
-<div class="say">
-<h3>Work orders</h3>
-<p class="count">2 of 7</p>
-<p class="shows">Each bar adds technician labor and vendor bills for one month</p>
-<p class="problem">Stuck work orders were hard to spot</p>
-<p class="does">Spend by month, with tabs for labor budget and trends, and CSV export</p>
 </div>
-<figure class="shot"><picture><source media="(max-width: 600px)" srcset="/assets/shots/work-orders-phone.webp" width="1050" height="1635"><img src="/assets/shots/work-orders.webp" width="2400" height="1143" loading="lazy" decoding="async" alt="Work orders dashboard: tabs for spend, labor budget, trends and work done above a bar chart of total work order spend for each month"></picture><figcaption>Sample data</figcaption></figure>
-</article>
-<article class="slide" data-id="labor">
-<div class="say">
-<h3>Labor efficiency</h3>
-<p class="count">3 of 7</p>
-<p class="shows">Other tabs cover status, monthly trends and outliers</p>
-<p class="problem">It was hard to tell which jobs were taking longer than usual</p>
-<p class="does">Technicians ranked by total hours, with work orders, hours per job and one-day completion</p>
-</div>
-<figure class="shot"><picture><source media="(max-width: 600px)" srcset="/assets/shots/labor-phone.webp" width="1050" height="1635"><img src="/assets/shots/labor.webp" width="2400" height="1143" loading="lazy" decoding="async" alt="Technician performance ranking: a table of technicians with total hours, work order count, hours per work order and share resolved in one day"></picture><figcaption>Sample data</figcaption></figure>
-</article>
-<article class="slide" data-id="hub">
-<div class="say">
-<h3>Operations hub</h3>
-<p class="count">4 of 7</p>
-<p class="shows">Each card names a department or an app and says what it is for</p>
-<p class="problem">Tools, data and requests were spread across different places</p>
-<p class="does">Built as one signed-in home for departments, apps and company links, now on staging</p>
-</div>
-<figure class="shot"><picture><source media="(max-width: 600px)" srcset="/assets/shots/hub-phone.webp" width="1050" height="1635"><img src="/assets/shots/hub.webp" width="2400" height="1143" loading="lazy" decoding="async" alt="Team hub home page: cards for the Operations, People and Finance departments, with apps such as a work order tracker and time off below"></picture><figcaption>Sample data</figcaption></figure>
-</article>
-<article class="slide" data-id="onboarding">
-<div class="say">
-<h3>Onboarding portal</h3>
-<p class="count">5 of 7</p>
-<p class="shows">Each sent invite shows its date and who sent it</p>
-<p class="problem">New hire access took about two weeks of back and forth</p>
-<p class="does">The lead’s view of one new hire: progress, and which access invites are sent</p>
-</div>
-<figure class="shot"><picture><source media="(max-width: 600px)" srcset="/assets/shots/onboarding-phone.webp" width="1050" height="1635"><img src="/assets/shots/onboarding.webp" width="2400" height="1143" loading="lazy" decoding="async" alt="Onboarding page for one new hire: cards for progress, required steps, invites owed and help requests, above access invites marked with the date each was sent"></picture><figcaption>Sample data</figcaption></figure>
-</article>
-<article class="slide" data-id="marketing">
-<div class="say">
-<h3>Marketing dashboard</h3>
-<p class="count">6 of 7</p>
-<p class="shows">The chart sets daily sessions against clicks from search</p>
-<p class="problem">Web, ad and social numbers lived in separate tools</p>
-<p class="does">One overview of sessions, search clicks, ad spend, conversions and new contacts</p>
-</div>
-<figure class="shot"><picture><source media="(max-width: 600px)" srcset="/assets/shots/marketing-phone.webp" width="1050" height="1635"><img src="/assets/shots/marketing.webp" width="2400" height="1143" loading="lazy" decoding="async" alt="Marketing overview: cards for sessions, search clicks, ad spend, conversions, new contacts and followers above a daily chart of sessions and search clicks"></picture><figcaption>Sample data</figcaption></figure>
+<figure class="diagram"><picture><source media="(max-width: 600px), (max-width: 900px) and (orientation: portrait), (max-width: 900px) and (max-height: 499px)" srcset="/assets/diagrams/platform-phone.svg" width="360" height="480"><img src="/assets/diagrams/platform.svg" width="1320" height="600" loading="lazy" decoding="async" alt="Scheduled sync jobs in a Cloudflare Worker read reports from the AppFolio API, waiting and retrying when it limits them. They save a copy in a Cloudflare D1 database with a record of every run. Dashboard pages in the same Worker read only that copy. Staff open the pages in a browser or inside the staff hub, both behind a company sign-in. A Refresh button puts a request on a queue, which runs that page’s syncs. Decision 1: pages read a copy, not the live system, because the reports API limits how fast it can be called. Decision 2: an empty report never clears good data, because an empty answer is not proof that the values are zero."></picture></figure>
 </article>
 <article class="slide" data-id="scorecard">
 <div class="say">
-<h3>Property scorecard</h3>
-<p class="count">7 of 7</p>
-<p class="shows">Arrows mark whether each figure went up or down</p>
-<p class="problem">There was no single view of how each property was doing</p>
-<p class="does">Rent roll, collection and vacancy loss, with a monthly and trailing 12-month chart</p>
+<h3>Performance scorecard</h3>
+<p class="count">2 of 5</p>
+<p class="problem">Monthly figures kept changing after people had signed them off</p>
+<div class="how">
+<p class="what">A monthly pipeline that checks each figure, locks closed months and gives staff and owners different views</p>
+<p class="stack"><span class="sr">Stack: </span>n8n, Cloudflare Workers, D1, Cron Triggers, Cloudflare Access, JavaScript, SQL, AppFolio API</p>
 </div>
-<figure class="shot"><picture><source media="(max-width: 600px)" srcset="/assets/shots/scorecard-phone.webp" width="1050" height="1635"><img src="/assets/shots/scorecard.webp" width="2400" height="1143" loading="lazy" decoding="async" alt="Property scorecard: cards for rent roll, collection, vacancy loss and credit loss above a line chart of monthly rent roll against its trailing 12-month average"></picture><figcaption>Sample data</figcaption></figure>
+</div>
+<figure class="diagram"><picture><source media="(max-width: 600px), (max-width: 900px) and (orientation: portrait), (max-width: 900px) and (max-height: 499px)" srcset="/assets/diagrams/scorecard-phone.svg" width="360" height="480"><img src="/assets/diagrams/scorecard.svg" width="1320" height="600" loading="lazy" decoding="async" alt="After a month closes, an n8n workflow reads rent roll and unit reports from AppFolio and sends signed requests to an ingest API on a Cloudflare Worker. The API checks the signature, the age of the request and the figures, then writes to a D1 ledger that holds one live row per property and month and keeps older versions. Authorized staff, signed in through Cloudflare Access, correct figures with a reason or sign a month off. A monthly job publishes unconfirmed months as preliminary. Staff see the full dashboard, owners see only their own properties, and the staff hub gets a read-only copy. Decision 1: a closed month is written once, because repeated syncs kept changing months people had already signed off. Decision 2: owners get their own database view, so internal figures are not in it to leak."></picture></figure>
+</article>
+<article class="slide" data-id="mcp">
+<div class="say">
+<h3>Content MCP server</h3>
+<p class="count">3 of 5</p>
+<p class="problem">Client teams had to ask for templates, guides and videos, or use another portal</p>
+<div class="how">
+<p class="what">An MCP server that lets each client team find its own content from inside Claude</p>
+<p class="stack"><span class="sr">Stack: </span>MCP, Cloudflare Workers, Durable Objects, D1, R2, KV, OAuth 2.1, TypeScript</p>
+</div>
+</div>
+<figure class="diagram"><picture><source media="(max-width: 600px), (max-width: 900px) and (orientation: portrait), (max-width: 900px) and (max-height: 499px)" srcset="/assets/diagrams/mcp-phone.svg" width="360" height="480"><img src="/assets/diagrams/mcp.svg" width="1320" height="600" loading="lazy" decoding="async" alt="Client teams and staff ask questions in Claude. Each connects through an OAuth 2.1 sign-in with a single access code. On every call the MCP server, a Cloudflare Worker, checks that access is still active, applies a rate limit and writes an audit row. Client tools find and open only that client’s templates, guides and videos. Staff tools manage content and are listed only for staff. The catalogue, search text and audit log are in D1 and the files are in R2. Text from stored content is labelled as data, not instructions, before it goes back to Claude. Decision 1: identity comes from the sign-in, never the prompt, so no client tool accepts a client ID. Decision 2: access is checked on every call, so a revoked client is refused even while the token is still valid."></picture></figure>
+</article>
+<article class="slide" data-id="hub">
+<div class="say">
+<h3>Staff hub, in staging</h3>
+<p class="count">4 of 5</p>
+<p class="problem">Staff tools, guides and figures lived at separate addresses</p>
+<div class="how">
+<p class="what">One sign-in and one address for tools, figures, guides and an assistant, on a shared base led by a teammate</p>
+<p class="stack"><span class="sr">Stack: </span>Next.js, Payload CMS, Cloudflare Workers, D1, R2, Cloudflare Access, TypeScript</p>
+</div>
+</div>
+<figure class="diagram"><picture><source media="(max-width: 600px), (max-width: 900px) and (orientation: portrait), (max-width: 900px) and (max-height: 499px)" srcset="/assets/diagrams/hub-phone.svg" width="360" height="480"><img src="/assets/diagrams/hub.svg" width="1320" height="600" loading="lazy" decoding="async" alt="Three kinds of source feed the hub. A read-only exporter copies the scorecard database each day, a connector pulls AppFolio figures each hour, and automations report each run. Scorecard copies are kept in R2; figures, guides and run status are in D1. The hub pages, built in Next.js, show executive figures and data to fix, system status, and an assistant with read-only tools. A router with one address checks the company sign-in and passes staff only to the apps they may open. The router and the hub core are a shared base led by a teammate. Decision 1: the hub reads a copy of the scorecard, and a test fails if the exporter gains a write statement. Decision 2: the assistant sees only what the asker can open."></picture></figure>
+</article>
+<article class="slide" data-id="onboarding">
+<div class="say">
+<h3>Onboarding platform</h3>
+<p class="count">5 of 5</p>
+<p class="problem">New hires waited on invites and answers with no shared view of who was stuck</p>
+<div class="how">
+<p class="what">A step-by-step site for new hires, with progress, help requests and check-ins for the people running it</p>
+<p class="stack"><span class="sr">Stack: </span>Cloudflare Workers, Hono, D1, Cloudflare Access, n8n, Fireworks AI, TypeScript</p>
+</div>
+</div>
+<figure class="diagram"><picture><source media="(max-width: 600px), (max-width: 900px) and (orientation: portrait), (max-width: 900px) and (max-height: 499px)" srcset="/assets/diagrams/onboarding-phone.svg" width="360" height="480"><img src="/assets/diagrams/onboarding.svg" width="1320" height="600" loading="lazy" decoding="async" alt="Onboarding steps are written in Markdown and checked when the site is built. New-hire records come from admins or an n8n workflow. The onboarding app, a Cloudflare Worker with Hono, serves step pages, an admin assistant and an admin view. It stores hires, progress, help requests and check-ins in D1. The assistant asks an open model for a plan, checks it and waits for a confirm. n8n sends the welcome and invite emails. Behind a company sign-in, new hires follow their steps, team leads record check-ins and admins see who is stuck. Decision 1: the assistant proposes and a person confirms, so nothing changes until an admin approves a checked plan. Decision 2: email addresses are swapped for placeholders before a request goes to the model."></picture></figure>
 </article>
 </div>
 <nav class="scene-bar" aria-label="Tour"><ol class="scene-steps"><li><button type="button">City</button></li><li><button type="button">Building</button></li><li><button type="button">Office</button></li><li><button type="button">Work</button></li></ol><a class="skip-tour" href="#build">Skip<span> the tour</span></a></nav>
 </div>
 </section>
 <section class="wrap" id="build" tabindex="-1">
-<span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span><h2>What I build</h2>
+<span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span><h2>What I do</h2>
 <div class="offers">
-<div><h3>Dashboards</h3><p>Your AppFolio or spreadsheet data in one view you can export</p></div>
-<div><h3>Portals</h3><p>Onboarding, team tools and internal apps behind a company sign-in</p></div>
-<div><h3>Automations</h3><p>Email sorting, follow-ups and lead handling that run without you</p></div>
+<div><h3>Design</h3><p>Data models, multi-tenant design, role-based access and audit logging</p></div>
+<div><h3>Build</h3><p>Dashboards, internal apps and MCP tools on Cloudflare Workers, in TypeScript and SQL</p></div>
+<div><h3>Run</h3><p>Scheduled syncs, tests, security audits, and health checks that catch silent failures</p></div>
 </div>
-<p class="muted">Each project is quoted after a short call. <a href="/services.html">How a project runs</a></p>
+<p class="muted"><a href="/services.html">Experience and skills</a></p>
 </section>
 <section class="wrap agents" id="agents">
 <span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span><h2>Agents I’ve built</h2>
@@ -152,9 +142,9 @@
 <p class="chat-note" id="chat-note">Replies come from ChatGPT and may be wrong. Messages are sent to OpenAI. <a href="/privacy-policy.html">Privacy policy</a></p>
 <div class="chat-log" role="log" aria-label="Conversation" tabindex="0"></div>
 <div class="chat-ideas"><p>Try one of these, or write your own</p>
-<button class="tool" type="button">What have you built for property managers?</button>
-<button class="tool" type="button">What could you automate for my team?</button>
-<button class="tool" type="button">How does a project start?</button>
+<button class="tool" type="button">What has Jerric built on Cloudflare?</button>
+<button class="tool" type="button">How does the MCP server keep clients apart?</button>
+<button class="tool" type="button">What is his experience with AI agents?</button>
 </div>
 <p class="chat-status" role="status"></p>
 <form class="chat-form"><label for="chat-input">Your message</label>
@@ -165,17 +155,18 @@
 </section>
 <section class="wrap about">
 <span class="squares" aria-hidden="true"><i class="occ"></i><i class="note"></i><i class="vac"></i></span><h2>About</h2>
-<p>I’m Jerric Barrameda, a computer science graduate from Bacolod, Philippines. I build internal systems for property and service businesses: dashboards, portals and automations.</p>
+<p>I’m Jerric Barrameda, a systems architect and software engineer. I design and ship internal platforms on Cloudflare, connect AI agents to business systems, and hunt down silent failures.</p>
+<p>I’m an enterprise architect and automation specialist at a marketing group. Before that I led automation at a repairs company. I hold a B.S. in Computer Science from the University of St. La Salle in Bacolod, Philippines.</p>
 </section>
 <section class="close wrap">
-<h2>Tell me what takes your team too long</h2>
-<p class="actions"><a class="btn" href="https://calendar.app.google/EJRJKYmPR8bZQxyt6" target="_blank" rel="noopener noreferrer">Book a call</a><a class="text" href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a></p>
+<h2>Hiring for a role like this?</h2>
+<p class="actions"><a class="btn" href="mailto:connect@jerricbarrameda.site">Email me</a><a class="text" href="/assets/jerric-barrameda-resume.pdf">Résumé</a><a class="text" href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a></p>
 </section>
 </main>
 <footer class="wrap">
-<div class="logo"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric AI</span></div>
+<div class="logo"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M256 256H128L0 128h128ZM256 128H128L0 0h128Z"/></svg><span>Jerric Barrameda</span></div>
 <p><a href="mailto:connect@jerricbarrameda.site">connect@jerricbarrameda.site</a></p>
-<p class="links"><a href="https://www.linkedin.com/in/jerricbarrameda" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/jerricautomate" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/channel/UC55Lfp7AdVFDsCbXPhcxjHw" target="_blank" rel="noopener noreferrer">YouTube</a><a href="/privacy-policy.html">Privacy policy</a></p>
+<p class="links"><a href="/assets/jerric-barrameda-resume.pdf">Résumé</a><a href="https://www.linkedin.com/in/jerricbarrameda" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/jerricautomate" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.youtube.com/channel/UC55Lfp7AdVFDsCbXPhcxjHw" target="_blank" rel="noopener noreferrer">YouTube</a><a href="/privacy-policy.html">Privacy policy</a></p>
 <p class="muted">© 2026 Jerric Barrameda</p>
 </footer>
 </body>

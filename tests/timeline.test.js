@@ -8,8 +8,8 @@ test('camera reaches each key on its screen', () => {
   assert.equal(stateAt(0).scene, 1); assert.equal(stateAt(3).scene, 4);
 });
 test('slides are square on the board one by one', () => {
-  for (let i = 0; i < 7; i++) near(stateAt(3 + i * SLIDE_SCREENS).slide, i);
-  near(stateAt(3.3).slide, .5); near(stateAt(TOTAL).slide, 6);
+  for (let i = 0; i < 5; i++) near(stateAt(3 + i * SLIDE_SCREENS).slide, i);
+  near(stateAt(3 + SLIDE_SCREENS / 2).slide, .5); near(stateAt(TOTAL).slide, 4);
 });
 test('moves from the first pixel, and never stands still', () => {
   const at = s => { const { cam, slide } = stateAt(s); return cam + slide; };

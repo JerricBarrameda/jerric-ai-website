@@ -5,11 +5,13 @@ import { layout } from '../scene/city.js';
 import { boardView, cameraAt } from '../scene/camera.js';
 
 test('3D only with motion allowed, WebGL and enough height', () => {
-  const ok = { reducedMotion: false, webgl: true, height: 812 };
+  const ok = { reducedMotion: false, webgl: true, width: 375, height: 812 };
   assert.equal(wants3D(ok), true);
   assert.equal(wants3D({ ...ok, reducedMotion: true }), false);
   assert.equal(wants3D({ ...ok, webgl: false }), false);
   assert.equal(wants3D({ ...ok, height: 375 }), false);
+  assert.equal(wants3D({ ...ok, width: 320, height: 568 }), false, 'too short a phone to read a drawing beside its words');
+  assert.equal(wants3D({ ...ok, width: 1280, height: 568 }), true);
 });
 
 test('the camera never flies through a building', () => {

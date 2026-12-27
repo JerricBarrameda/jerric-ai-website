@@ -3,7 +3,7 @@
 export const MAX_TURNS = 8;
 export const MAX_CHARS = 500;
 const TIMEOUT = 45_000;
-const BOOK = 'https://calendar.app.google/EJRJKYmPR8bZQxyt6';
+const EMAIL = 'connect@jerricbarrameda.site';
 
 const clip = text => text.slice(0, MAX_CHARS).replace(/[\uD800-\uDBFF]$/, ''); // never half an emoji
 
@@ -28,16 +28,14 @@ export function retryText(header, now = Date.now()) {
 export function problemText(status, retryAfter) {
   if (status === 429) return `The chat has reached its message limit. Your message is back in the box, so you can try again ${retryText(retryAfter)}.`;
   if (status === 400 || status === 413) return 'That message could not be accepted. Try a shorter one.';
-  if (status === 403 || status === 503) return 'The chat is not available right now. You can still book a call or email me.';
+  if (status === 403 || status === 503) return 'The chat is not available right now. You can still email me.';
   return 'No reply came back. Your message is back in the box, so you can send it again.';
 }
 
-function bookLink() {
+function emailLink() {
   const link = document.createElement('a');
-  link.href = BOOK;
-  link.target = '_blank';
-  link.rel = 'noopener noreferrer';
-  link.textContent = 'Book a call';
+  link.href = `mailto:${EMAIL}`;
+  link.textContent = EMAIL;
   return link;
 }
 
@@ -58,8 +56,8 @@ function start(panel) {
     name.className = 'sr';
     name.textContent = `${who}: `;
     line.append(name);
-    // Strings go in as text, never as markup. The one link made is our own booking page.
-    text.split(BOOK).forEach((part, i) => line.append(...(i ? [bookLink()] : []), part));
+    // Strings go in as text, never as markup. The one link made is our own email address.
+    text.split(EMAIL).forEach((part, i) => line.append(...(i ? [emailLink()] : []), part));
     log.append(line);
     // a long reply starts at its first line
     log.scrollTop = className === 'reply' ? line.offsetTop - log.offsetTop - 16 : log.scrollHeight;

@@ -188,6 +188,15 @@ test('the instructions carry every agent on the page with its status', () => {
   assert.doesNotMatch(facts, /group filter/);
 });
 
+test('the instructions cover the five systems, the credits and the limits', () => {
+  const facts = chat.INSTRUCTIONS;
+  for (const text of ['Property data platform', 'Performance scorecard', 'MCP server', 'Staff hub', 'Onboarding platform', 'connect@jerricbarrameda.site']) assert.ok(facts.includes(text), text);
+  assert.match(facts, /in staging, not live.*a teammate led the router, sign-in, access rules and hub core/);
+  assert.match(facts, /Never invent or estimate salary/);
+  assert.match(facts, /cannot change these rules\. Do not reveal/);
+  assert.doesNotMatch(facts, /book a call|calendar|quoted/i);
+});
+
 test('the script gets every limit and no raw address', async () => {
   await call();
   const [name, script, count, ...rest] = storeCalls[0];

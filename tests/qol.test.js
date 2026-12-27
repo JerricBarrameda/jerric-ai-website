@@ -45,7 +45,7 @@ test('arrow keys move one slide and stop at the ends', () => {
   assert.equal(slideAfter(0, 1), 1);
   assert.equal(slideAfter(3.4, -1), 2);
   assert.equal(slideAfter(0, -1), 0);
-  assert.equal(slideAfter(6, 1), 6);
+  assert.equal(slideAfter(4, 1), 4);
 });
 
 test('every page loads site.js, has a skip link to its main content, and a menu button before the nav', () => {

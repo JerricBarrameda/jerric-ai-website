@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480" role="img" aria-labelledby="t d" fill="#f6f9f7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Internal staff hub</title>
+<desc id="d">Three kinds of source feed the hub. A read-only exporter copies the scorecard database each day, a connector pulls AppFolio figures each hour, and automations report each run. Scorecard copies are kept in R2; figures, guides and run status are in D1. The hub pages, built in Next.js, show executive figures and data to fix, system status, and an assistant with read-only tools. A router with one address checks the company sign-in and passes staff only to the apps they may open. The router and the hub core are a shared base led by a teammate. Decision 1: the hub reads a copy of the scorecard, and a test fails if the exporter gains a write statement. Decision 2: the assistant sees only what the asker can open.</desc>
+<defs>
+<linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="480"><stop offset="0" stop-color="#123230"/><stop offset="0.34" stop-color="#1f4d49"/><stop offset="0.62" stop-color="#3d635a"/><stop offset="0.74" stop-color="#52634f"/><stop offset="0.86" stop-color="#1c3b39"/><stop offset="1" stop-color="#122b2a"/></linearGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5a55"/><stop offset="1" stop-color="#17393a"/></linearGradient>
+<linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17403e"/><stop offset="1" stop-color="#0f2a2a"/></linearGradient>
+<linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0.3" stop-color="#17403e" stop-opacity="0"/><stop offset="0.62" stop-color="#17403e" stop-opacity="0.62"/><stop offset="1" stop-color="#0f2a2a" stop-opacity="0.8"/></linearGradient>
+<radialGradient id="gg"><stop offset="0" stop-color="#7d9180" stop-opacity="0.42"/><stop offset="0.4" stop-color="#7d9180" stop-opacity="0.25"/><stop offset="0.75" stop-color="#7d9180" stop-opacity="0.06"/><stop offset="1" stop-color="#7d9180" stop-opacity="0"/></radialGradient>
+<radialGradient id="ga"><stop offset="0" stop-color="#e6bd72" stop-opacity="0.5"/><stop offset="0.25" stop-color="#e6bd72" stop-opacity="0.39"/><stop offset="0.5" stop-color="#e6bd72" stop-opacity="0.18"/><stop offset="0.75" stop-color="#e6bd72" stop-opacity="0.05"/><stop offset="1" stop-color="#e6bd72" stop-opacity="0"/></radialGradient>
+<radialGradient id="gt"><stop offset="0" stop-color="#72d7d3" stop-opacity="0.46"/><stop offset="0.25" stop-color="#72d7d3" stop-opacity="0.36"/><stop offset="0.5" stop-color="#72d7d3" stop-opacity="0.17"/><stop offset="0.75" stop-color="#72d7d3" stop-opacity="0.05"/><stop offset="1" stop-color="#72d7d3" stop-opacity="0"/></radialGradient>
+<linearGradient id="own" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbf7" stop-opacity="0.24"/><stop offset="0.5" stop-color="#cfeae5" stop-opacity="0.11"/><stop offset="1" stop-color="#cfeae5" stop-opacity="0.15"/></linearGradient>
+<linearGradient id="out" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9fbf7" stop-opacity="0.13"/><stop offset="1" stop-color="#cfeae5" stop-opacity="0.06"/></linearGradient>
+<linearGradient id="note" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ee" stop-opacity="0.12"/><stop offset="1" stop-color="#0c2222" stop-opacity="0.16"/></linearGradient>
+<linearGradient id="store" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a9f9b" stop-opacity="0.5"/><stop offset="0.55" stop-color="#23807d" stop-opacity="0.5"/><stop offset="1" stop-color="#23807d" stop-opacity="0.56"/></linearGradient>
+<linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#666b6b" stop-opacity="0.88"/><stop offset="1" stop-color="#545a5a" stop-opacity="0.9"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="0.4" stop-color="#fff" stop-opacity="0.3"/><stop offset="0.75" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0.45"/></linearGradient>
+<linearGradient id="eo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.46"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.14"/><stop offset="1" stop-color="#fff" stop-opacity="0.24"/></linearGradient>
+<linearGradient id="es" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9fffb" stop-opacity="0.95"/><stop offset="0.45" stop-color="#72d7d3" stop-opacity="0.5"/><stop offset="1" stop-color="#72d7d3" stop-opacity="0.75"/></linearGradient>
+<linearGradient id="eb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="0.5" stop-color="#c9cdcc" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0.4"/></linearGradient>
+<pattern id="rib" width="6" height="8" patternUnits="userSpaceOnUse"><rect width="2" height="8" fill="#101818" opacity=".2"/></pattern>
+<clipPath id="c"><rect x="12" y="10" width="162" height="60" rx="9"/><rect x="186" y="10" width="162" height="60" rx="9"/><rect x="12" y="92.5" width="162" height="44" rx="9"/><rect x="186" y="92.5" width="162" height="44" rx="9"/><rect x="12" y="159" width="162" height="44" rx="9"/><rect x="186" y="159" width="162" height="44" rx="9"/><rect x="12" y="225.5" width="336" height="44" rx="9"/><rect x="12" y="302" width="336" height="44" rx="9"/><rect x="12" y="354" width="336" height="119" rx="9"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#e3ece8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M9 1L1 5L9 9" fill="none" stroke="#e3ece8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<g id="frost"><rect width="360" height="480" fill="url(#sky)"/><rect width="360" height="480" fill="url(#sb)"/><ellipse cx="114.6" cy="336" rx="37.7" ry="172.8" fill="url(#gg)"/><ellipse cx="228.1" cy="336" rx="38.9" ry="172.8" fill="url(#gg)"/><circle cx="14.9" cy="385" r="34.2" fill="url(#ga)"/><circle cx="27.3" cy="399.3" r="28.6" fill="url(#ga)"/><circle cx="27.3" cy="427.8" r="26.6" fill="url(#ga)"/><circle cx="14.9" cy="442.1" r="34.9" fill="url(#ga)"/><circle cx="135" cy="284.4" r="30" fill="url(#ga)"/><circle cx="172.2" cy="284.4" r="30.4" fill="url(#ga)"/><circle cx="197" cy="298.7" r="24.3" fill="url(#ga)"/><circle cx="311.6" cy="303.7" r="38.1" fill="url(#ga)"/><circle cx="262" cy="318" r="37.6" fill="url(#ga)"/><circle cx="286.8" cy="332.3" r="29.3" fill="url(#ga)"/><circle cx="299.2" cy="332.3" r="42.1" fill="url(#ga)"/><circle cx="336.4" cy="446.3" r="32.7" fill="url(#ga)"/><rect width="360" height="480" fill="#123230" opacity=".42"/></g>
+</defs>
+<rect width="360" height="480" fill="url(#sky)"/>
+<g><path d="M5 223.5h80.6V480h-80.6zM85.8 199.3h89.2V480h-89.2zM184.3 104.1h67.4V480h-67.4zM257.9 199.8h97.2V480h-97.2z" fill="url(#far)"/><path d="M5 245.5h99.2V480h-99.2zM125.1 216.2h91.4V480h-91.4zM239.7 292.6h115.4V480h-115.4z" fill="url(#near)"/><path d="M12.4 254.2h5v6h-5zM62 254.2h5v6h-5zM86.8 254.2h5v6h-5zM24.8 268.5h5v6h-5zM37.2 268.5h5v6h-5zM74.4 268.5h5v6h-5zM12.4 297h5v6h-5zM37.2 297h5v6h-5zM62 311.2h5v6h-5zM12.4 325.5h5v6h-5zM37.2 325.5h5v6h-5zM74.4 325.5h5v6h-5zM86.8 325.5h5v6h-5zM37.2 339.8h5v6h-5zM86.8 339.8h5v6h-5zM74.4 354h5v6h-5zM86.8 354h5v6h-5zM12.4 368.3h5v6h-5zM12.4 382.5h5v6h-5zM24.8 382.5h5v6h-5zM37.2 382.5h5v6h-5zM24.8 396.8h5v6h-5zM37.2 396.8h5v6h-5zM74.4 396.8h5v6h-5zM12.4 411.1h5v6h-5zM49.6 411.1h5v6h-5zM86.8 411.1h5v6h-5zM24.8 425.3h5v6h-5zM86.8 425.3h5v6h-5zM12.4 439.6h5v6h-5zM62 439.6h5v6h-5zM132.5 224.9h5v6h-5zM169.7 224.9h5v6h-5zM194.5 224.9h5v6h-5zM144.9 239.2h5v6h-5zM182.1 239.2h5v6h-5zM194.5 239.2h5v6h-5zM144.9 253.4h5v6h-5zM144.9 267.7h5v6h-5zM157.3 267.7h5v6h-5zM157.3 310.5h5v6h-5zM169.7 310.5h5v6h-5zM194.5 310.5h5v6h-5zM182.1 324.7h5v6h-5zM194.5 324.7h5v6h-5zM169.7 339h5v6h-5zM194.5 339h5v6h-5zM157.3 353.2h5v6h-5zM157.3 367.5h5v6h-5zM182.1 367.5h5v6h-5zM169.7 381.8h5v6h-5zM182.1 381.8h5v6h-5zM157.3 396h5v6h-5zM157.3 410.3h5v6h-5zM144.9 424.5h5v6h-5zM182.1 424.5h5v6h-5zM194.5 424.5h5v6h-5zM194.5 438.8h5v6h-5zM247.1 301.3h5v6h-5zM309.1 301.3h5v6h-5zM259.5 315.5h5v6h-5zM309.1 315.5h5v6h-5zM247.1 329.8h5v6h-5zM284.3 329.8h5v6h-5zM296.7 329.8h5v6h-5zM259.5 344h5v6h-5zM271.9 344h5v6h-5zM259.5 372.6h5v6h-5zM284.3 372.6h5v6h-5zM296.7 372.6h5v6h-5zM321.5 372.6h5v6h-5zM284.3 386.8h5v6h-5zM247.1 401.1h5v6h-5zM309.1 401.1h5v6h-5zM296.7 415.3h5v6h-5zM247.1 429.6h5v6h-5zM333.9 443.9h5v6h-5z" fill="#e6bd72" opacity=".62"/><path d="M24.8 254.2h5v6h-5zM37.2 254.2h5v6h-5zM49.6 297h5v6h-5zM86.8 297h5v6h-5zM49.6 311.2h5v6h-5zM24.8 339.8h5v6h-5zM62 368.3h5v6h-5zM49.6 396.8h5v6h-5zM49.6 439.6h5v6h-5zM86.8 439.6h5v6h-5zM157.3 253.4h5v6h-5zM169.7 324.7h5v6h-5zM182.1 339h5v6h-5zM132.5 381.8h5v6h-5zM144.9 381.8h5v6h-5zM169.7 410.3h5v6h-5zM132.5 424.5h5v6h-5zM259.5 329.8h5v6h-5zM284.3 344h5v6h-5zM284.3 358.3h5v6h-5zM321.5 358.3h5v6h-5zM333.9 358.3h5v6h-5zM271.9 372.6h5v6h-5zM321.5 401.1h5v6h-5zM247.1 415.3h5v6h-5zM321.5 415.3h5v6h-5zM284.3 429.6h5v6h-5zM309.1 429.6h5v6h-5zM333.9 429.6h5v6h-5zM271.9 443.9h5v6h-5zM309.1 443.9h5v6h-5zM321.5 443.9h5v6h-5z" fill="#72d7d3" opacity=".5"/></g>
+<g fill="#04100f"><rect x="7" y="8" width="172" height="70" rx="14" opacity="0.07"/><rect x="9" y="10" width="168" height="66" rx="12" opacity="0.1"/><rect x="11" y="12" width="164" height="62" rx="10" opacity="0.14"/>
+<rect x="181" y="8" width="172" height="70" rx="14" opacity="0.07"/><rect x="183" y="10" width="168" height="66" rx="12" opacity="0.1"/><rect x="185" y="12" width="164" height="62" rx="10" opacity="0.14"/>
+<rect x="7" y="90.5" width="172" height="54" rx="14" opacity="0.07"/><rect x="9" y="92.5" width="168" height="50" rx="12" opacity="0.1"/><rect x="11" y="94.5" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="181" y="90.5" width="172" height="54" rx="14" opacity="0.07"/><rect x="183" y="92.5" width="168" height="50" rx="12" opacity="0.1"/><rect x="185" y="94.5" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="157" width="172" height="54" rx="14" opacity="0.07"/><rect x="9" y="159" width="168" height="50" rx="12" opacity="0.1"/><rect x="11" y="161" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="181" y="157" width="172" height="54" rx="14" opacity="0.07"/><rect x="183" y="159" width="168" height="50" rx="12" opacity="0.1"/><rect x="185" y="161" width="164" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="223.5" width="346" height="54" rx="14" opacity="0.07"/><rect x="9" y="225.5" width="342" height="50" rx="12" opacity="0.1"/><rect x="11" y="227.5" width="338" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="300" width="346" height="54" rx="14" opacity="0.07"/><rect x="9" y="302" width="342" height="50" rx="12" opacity="0.1"/><rect x="11" y="304" width="338" height="46" rx="10" opacity="0.14"/>
+<rect x="7" y="352" width="346" height="129" rx="14" opacity="0.07"/><rect x="9" y="354" width="342" height="125" rx="12" opacity="0.1"/><rect x="11" y="356" width="338" height="121" rx="10" opacity="0.14"/></g>
+<g clip-path="url(#c)"><use href="#frost"/></g>
+<rect x="12" y="10" width="162" height="60" rx="9" fill="url(#own)"/><rect x="12.5" y="10.5" width="161" height="59" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="186" y="10" width="162" height="60" rx="9" fill="url(#own)"/><rect x="186.5" y="10.5" width="161" height="59" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="12" y="92.5" width="162" height="44" rx="9" fill="url(#store)"/><rect x="12.5" y="93" width="161" height="43" rx="8.5" fill="none" stroke="url(#es)"/>
+<rect x="186" y="92.5" width="162" height="44" rx="9" fill="url(#store)"/><rect x="186.5" y="93" width="161" height="43" rx="8.5" fill="none" stroke="url(#es)"/>
+<rect x="12" y="159" width="162" height="44" rx="9" fill="url(#own)"/><rect x="12.5" y="159.5" width="161" height="43" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="186" y="159" width="162" height="44" rx="9" fill="url(#own)"/><rect x="186.5" y="159.5" width="161" height="43" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="12" y="225.5" width="336" height="44" rx="9" fill="url(#base)"/><rect x="12" y="225.5" width="336" height="44" rx="9" fill="url(#rib)"/><rect x="12.5" y="226" width="335" height="43" rx="8.5" fill="none" stroke="url(#eb)"/>
+<rect x="12" y="302" width="336" height="44" rx="9" fill="url(#own)"/><rect x="12.5" y="302.5" width="335" height="43" rx="8.5" fill="none" stroke="url(#e)"/>
+<rect x="12" y="354" width="336" height="119" rx="9" fill="url(#note)"/><rect x="12.5" y="354.5" width="335" height="118" rx="8.5" fill="none" stroke="url(#eo)"/>
+<path d="M90 72 L90 90.5" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M270 72 L270 90.5" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M90 138.5 L90 157" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M270 138.5 L270 157" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M90 205 L90 223.5" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M270 205 L270 223.5" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M120 271.5 L120 300" fill="none" stroke="#e3ece8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M12 285.75 L348 285.75" fill="none" stroke="#72d7d3" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="213.7" y="276.8" width="52.7" height="18" rx="9" fill="#123230" stroke="#72d7d3"/>
+<rect x="150" y="16" width="18" height="18" rx="5" fill="#e6bd72"/>
+<rect x="324" y="165" width="18" height="18" rx="5" fill="#e6bd72"/>
+<rect x="20" y="363" width="18" height="18" rx="5" fill="#e6bd72"/>
+<rect x="20" y="420" width="18" height="18" rx="5" fill="#e6bd72"/>
+<text x="22" y="29.04" font-size="14" font-weight="600">Scorecard copy</text>
+<text x="22" y="45.04" font-size="12.6" fill="#e3ece8">Read-only, once</text>
+<text x="22" y="61.04" font-size="12.6" fill="#e3ece8">a day</text>
+<text x="159" y="29.32" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">1</text>
+<text x="196" y="29.04" font-size="14" font-weight="600">AppFolio figures</text>
+<text x="196" y="45.04" font-size="12.6" fill="#e3ece8">Every hour, plus</text>
+<text x="196" y="61.04" font-size="12.6" fill="#e3ece8">job run reports</text>
+<text x="22" y="111.54" font-size="14" font-weight="600">R2 storage</text>
+<text x="22" y="127.54" font-size="12.6" fill="#e3ece8">Scorecard copies</text>
+<text x="196" y="111.54" font-size="14" font-weight="600">D1 database</text>
+<text x="196" y="127.54" font-size="12.6" fill="#e3ece8">Figures, status</text>
+<text x="22" y="178.04" font-size="14" font-weight="600">Pages</text>
+<text x="22" y="194.04" font-size="12.6" fill="#e3ece8">Figures, status</text>
+<text x="196" y="178.04" font-size="14" font-weight="600">Assistant</text>
+<text x="196" y="194.04" font-size="12.6" fill="#e3ece8">Read-only tools</text>
+<text x="333" y="178.32" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">2</text>
+<text x="22" y="244.54" font-size="14" font-weight="600">Hub core and router</text>
+<text x="22" y="260.54" font-size="12.6" fill="#e3ece8">Shared base, led by a teammate</text>
+<text x="240" y="290.15" font-size="12.6" fill="#a8ebe7" text-anchor="middle">Sign-in</text>
+<text x="22" y="321.04" font-size="14" font-weight="600">Staff</text>
+<text x="22" y="337.04" font-size="12.6" fill="#e3ece8">One sign-in for every tool</text>
+<text x="29" y="376.32" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">1</text>
+<text x="46" y="376.5" font-size="13.4" font-weight="600">The hub reads a copy of the scorecard</text>
+<text x="46" y="392.5" font-size="12.6" fill="#e3ece8">The exporter cannot write, and a test</text>
+<text x="46" y="408.5" font-size="12.6" fill="#e3ece8">fails if anyone adds a write.</text>
+<text x="29" y="433.32" font-size="13" font-weight="600" fill="#17211f" text-anchor="middle">2</text>
+<text x="46" y="433.5" font-size="13.4" font-weight="600">The assistant sees what the asker sees</text>
+<text x="46" y="449.5" font-size="12.6" fill="#e3ece8">Its tools are read-only and run as the</text>
+<text x="46" y="465.5" font-size="12.6" fill="#e3ece8">signed-in person.</text>
+</svg>

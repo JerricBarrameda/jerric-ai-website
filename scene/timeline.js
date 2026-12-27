@@ -1,5 +1,5 @@
-export const SLIDE_COUNT = 7;
-export const SLIDE_SCREENS = 0.6;
+export const SLIDE_COUNT = 5;
+export const SLIDE_SCREENS = 0.75;
 export const TOTAL = 3 + (SLIDE_COUNT - 1) * SLIDE_SCREENS; // 3 camera moves, then the slides; the last one leaves with the page
 
 const clamp = (x, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, x));
